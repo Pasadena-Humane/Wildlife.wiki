@@ -8,6 +8,8 @@ Write "Page # of #" at the top of the sheet. Fill in the current date.
 
 Incidents are listed by rows. Each column header is explained below.
 
+![log sheet image](assets/screenshots/helpline-log.png)
+
 ## Time
 
 Date/time the incident was received.
