@@ -1,12 +1,12 @@
 The Helpline log sheet is used to record incidents. Alternatively, incidents can be entered directly into WRMD's [Hotline Incident](WRMD-How-to-Create-a-Hotline-Incident).
 
-# Important Written Notes
+# Important Notes to Write
 
-Write "Page of # of #" at the top of the sheet. Fill in the current date.
+Write "Page # of #" at the top of the sheet. Fill in the current date.
 
 # Columns
 
-Incidents are recorded in rows. Each column header is explained below.
+Incidents are listed by rows. Each column header is explained below.
 
 ## Time
 
@@ -22,27 +22,27 @@ The animal species and the quantity in parenthesis.
 
 ## Category
 
-The type of incident:
+Write the type of incident:
 
-- Injured
-- Entrapment
-- Contamination
-- Orphaned
-- Conflict
-- Grounding
-- Re-nesting
-- Illegal Activity
-- Other
-- Unknown
-- General Information
+- **Injured**
+- **Entrapment**
+- **Contamination**
+- **Orphaned**
+- **Conflict**
+- **Grounding**
+- **Re-nesting**
+- **Illegal Activity**
+- **Other**
+- **Unknown**
+- **General Information**
 
 ## Status
 
-Write the status of the incident when completed or at the end of shift/day:
+Write the final status of the incident when completed or by the end of the shift:
 
-- Open (O)
-- Unresolved (U)
-- Resolved (R)
+- **Open (O):** Incident is ongoing and further communication is expected.
+- **Unresolved (U):** RP did not reply, no actions taken, etc.
+- **Resolved (R):** Incident closed with no further action needed.
 
 ## Name
 
@@ -54,7 +54,7 @@ RP's phone number.
 
 ## Address
 
-Where the incident occurred. 
+Where the animal was found or incident occurred.
 
 ## Issue
 
@@ -62,17 +62,17 @@ Describe the problem or situation.
 
 ## Communication
 
-The information provided to the RP. This can include the final action taken.
+The information provided to the RP. This can include any final steps taken (e.g., ACO was dispatched).
 
 ## Resolution
 
-Write the resolution of the incident when completed or at the end of shift/day:
+Write the resolution of the incident when completed or by the end of the shift:
 
-- Admitted
-- Diverted
-- Unresolved
-- Education
+- **Admitted:** ACO dispatched or animal was dropped off.
+- **Unresolved:** RP did not reply, no actions taken, etc.
+- **Education:** Information was provided to RP with no further action needed.
+- **Diverted:** Any resolution that does not fall under one of the above (e.g., out of service area).
 
 ## Initials
 
-Helpline responder's initials.
+Responder's initials.

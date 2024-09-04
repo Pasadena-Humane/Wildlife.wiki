@@ -2,19 +2,23 @@
 
 RP should been instructed to meet in the [Goodwill parking lot](Template-Responses#meet-in-goodwill-parking). Once they have arrived:
 
-- Go to room W5
+Go to room W5.
 
-`insert image here`
+![door image](assets/images/w5-door.jpg)
 
-- Wear the gloves provided
+Gloves are available on the wall.
 
-`insert image here`
+![gloves image](assets/images/w5-gloves.jpg)
 
-- Take the WILDLIFE INTAKE FORM
+Take the WILDLIFE INTAKE FORM from the nearest desk.
 
-`insert image here`
+![form image](assets/images/w5-wildlife-intake-form.jpg)
 
-- Exit through the garage door to the parking lot
+Exit through the garage door to the parking lot.
+
+![garage button image](assets/images/w5-garage-button.jpg)
+
+![goodwill aerial image](assets/images/goodwill-aerial-circle.jpg)
 
 # Step 2: Pick up the animal
 
@@ -28,6 +32,6 @@ Take the animal into room W4 and place its container onto the Wildlife Intake Sh
 
 # Step 4: Admit the animal into WRMD
 
-Use the WILDLIFE INTAKE FORM to [admit the animal into WRMD](WRMD-How-to-Admit-a-Patient).
+Use the information from the WILDLIFE INTAKE FORM to [admit the animal into WRMD](WRMD-How-to-Admit-a-Patient).
 
 Once admitted, [print a cage card](WRMD-How-to-Print-Cage-Cards) and place it next to the animal's container.
