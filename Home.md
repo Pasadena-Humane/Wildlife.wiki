@@ -12,7 +12,7 @@ The Wiki is hosted on a site called GitHub. If you are new, here are some tips o
 
 :hospital: [How to Admit a Patient](WRMD-How-to-Admit-a-Patient) 
 
-:telephone_receiver: [How to Create a Hotline Incident](WRMD-How-to-Create-a-Hotline-Incident)
+:clipboard: [How to Fill Out the Helpline Log](How-to-Fill-Out-the-Helpline-Log)
 
 :package: [How to Intake Dropped Off Animals](How-to-Intake-Dropped-Off-Animals)
 
