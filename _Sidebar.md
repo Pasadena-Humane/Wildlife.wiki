@@ -8,7 +8,7 @@
   <summary>How To</summary>
 
   <br>[[How to Admit a Patient | WRMD-How-to-Admit-a-Patient]]</br>
-  <br>[[How to Create a Hotline Incident | WRMD-How-to-Create-a-Hotline-Incident]]</br>
+  <br>[[How to Fill Out the Helpline Log | How-to-Fill-Out-the-Helpline-Log]]</br>
   <br>[[How to Print Cage Cards | WRMD-How-to-Print-Cage-Cards]]</br>
   <br>[[How to Request ACO Dispatch | Teams-ACO-Dispatch]]</br>
   <br>[[How to Request Humane Exclusion | Teams-Humane-Exclusion]]</br>
