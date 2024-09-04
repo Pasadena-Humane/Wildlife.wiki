@@ -10,14 +10,14 @@ The Wiki is hosted on a site called GitHub. If you are new, here are some tips o
 
 # How To
 
-🏥 [How to Admit a Patient](WRMD-How-to-Admit-a-Patient)
+:hospital: [How to Admit a Patient](WRMD-How-to-Admit-a-Patient) 
 
-: [How to Create a Hotline Incident](WRMD-How-to-Create-a-Hotline-Incident)
+:telephone_receiver: [How to Create a Hotline Incident](WRMD-How-to-Create-a-Hotline-Incident)
 
-📦 [How to Intake Dropped Off Animals](How-to-Intake-Dropped-Off-Animals)
+:package: [How to Intake Dropped Off Animals](How-to-Intake-Dropped-Off-Animals)
 
-🖨️ [How to Print Cage Cards](WRMD-How-to-Print-Cage-Cards)
+:printer: [How to Print Cage Cards](WRMD-How-to-Print-Cage-Cards)
 
-🚐 [How to Request ACO Dispatch](Teams-ACO-Dispatch)
+:minibus: [How to Request ACO Dispatch](Teams-ACO-Dispatch)
 
-🚧 [How to Request Humane Exclusion](Teams-Humane-Exclusion)
+:construction: [How to Request Humane Exclusion](Teams-Humane-Exclusion)
