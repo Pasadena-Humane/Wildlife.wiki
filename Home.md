@@ -1,6 +1,6 @@
 This is the Pasadena Humane Wildlife Helpline Wiki. It acts as a central hub for training, guides, and "how to" procedures.
 
-The Wiki is hosted on a site called GitHub. If you are new, here are some tips on [navigating GitHub]().
+The Wiki is hosted on a site called GitHub. If you are new, here are some tips on [navigating GitHub](Navigating-GitHub).
 
 # Guides
 
