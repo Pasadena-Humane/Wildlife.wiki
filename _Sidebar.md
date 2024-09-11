@@ -15,6 +15,20 @@
 </details>
 
 <details>
+  <summary>Flyers</summary>
+
+<br>[Bear](assets/pdf/WildlifeFlyers-Bear.pdf)</br>
+<br>[Bobcat](assets/pdf/WildlifeFlyers-Bobcat.pdf)</br>
+<br>[Coyote](assets/pdf/WildlifeFlyers-Coyote.pdf)</br>
+<br>[Deer](assets/pdf/WildlifeFlyers-Deer.pdf)</br>
+<br>[Opossum](assets/pdf/WildlifeFlyers-Opossum.pdf)</br>
+<br>[Peafowl](assets/pdf/WildlifeFlyers-Peafowl.pdf)</br>
+<br>[Raccoon](assets/pdf/WildlifeFlyers-Raccoon.pdf)</br>
+<br>[Rattlesnake](assets/pdf/WildlifeFlyers-Rattlesnake.pdf)</br>
+<br>[Skunk](assets/pdf/WildlifeFlyers-Skunk.pdf)</br>
+</details>
+
+<details>
   <summary>Wildlife Conflict Guide (WCG)</summary>
   
   <br>[[Bats | WCG-Bats]]</br>

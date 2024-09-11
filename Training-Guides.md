@@ -1,3 +1,5 @@
+Initial training guides provided in the onboarding email.
+
 # Required
 
 You should review these, ideally before your first shift.

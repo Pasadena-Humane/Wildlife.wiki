@@ -1,14 +1,21 @@
+Welcome to the Pasadena Humane Wildlife Helpline Wiki! It acts as a central hub for training, guides, and "how to" procedures.
+
+The Wiki is hosted on GitHub. If you are new to it, here are some tips on [navigating GitHub](Navigating-GitHub).
+
+**Contents**
+
+- [Guides](#guides)
+- [How To](#how-to)
+- [Flyers](#flyers)
+- [Issues](#issues)
+
 ![opo image](assets/images/wildlife-conflict-guide-opossums-1.png)
-
-This is the Pasadena Humane Wildlife Helpline Wiki. It acts as a central hub for training, guides, and "how to" procedures.
-
-The Wiki is hosted on a site called GitHub. If you are new, here are some tips on [navigating GitHub](Navigating-GitHub).
 
 # Guides
 
-- [Template Responses](Template-Responses): Recommended responses to common Requesting Party's (RP) text messages.
-- [Training Guides](Training-Guides): Initial training guides provided in the onboarding email.
-- [Wildlife Conflict Guide (WCG)](Wildlife-Conflict-Guide): Guide to common animals encountered by the public (includes helpful tips and advice).
+- [Template Responses](Template-Responses)
+- [Training Guides](Training-Guides)
+- [Wildlife Conflict Guide (WCG)](Wildlife-Conflict-Guide)
 
 # How To
 
@@ -23,3 +30,27 @@ The Wiki is hosted on a site called GitHub. If you are new, here are some tips o
 :minibus: [How to Request ACO Dispatch](Teams-ACO-Dispatch)
 
 :construction: [How to Request Humane Exclusion](Teams-Humane-Exclusion)
+
+# Flyers
+
+:bear: [Bear](assets/pdf/WildlifeFlyers-Bear.pdf)
+
+:cat: [Bobcat](assets/pdf/WildlifeFlyers-Bobcat.pdf)
+
+:wolf: [Coyote](assets/pdf/WildlifeFlyers-Coyote.pdf)
+
+:deer: [Deer](assets/pdf/WildlifeFlyers-Deer.pdf)
+
+:paw_prints: [Opossum](assets/pdf/WildlifeFlyers-Opossum.pdf)
+
+:bird: [Peafowl](assets/pdf/WildlifeFlyers-Peafowl.pdf)
+
+:paw_prints: [Raccoon](assets/pdf/WildlifeFlyers-Raccoon.pdf)
+
+:snake: [Rattlesnake](assets/pdf/WildlifeFlyers-Rattlesnake.pdf)
+
+:skunk: [Skunk](assets/pdf/WildlifeFlyers-Skunk.pdf)
+
+# Issues
+
+Problems, questions, or suggestions for this Wiki? Please [submit an issue](Navigating-GitHub#issues).
