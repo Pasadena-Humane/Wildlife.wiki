@@ -8,6 +8,12 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 - [Avian Influenza](#avian-influenza)
 - [Bear Info](#bear-info)
 - [Bee Keepers](#bee-keepers)
+- [Bird](#bird)
+  - [Nestling General](#nestling-general)
+  - [Nestling Reunite](#nestling-reunite)
+  - [Fledgling Response 1](#fledgling-response-1)
+  - [Fledgling Response 2](#fledgling-response-2)
+  - [Window Strike Bird (with no obvious injuries)](#window-strike-bird-with-no-obvious-injuries)
 - [Bobcat Info](#bobcat-info)
 - [Coyote Info](#coyote-info)
   - [Coyote Still Mobile](#coyote-still-mobile)
@@ -16,17 +22,25 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 - [Deer Still Mobile](#deer-still-mobile)
 - [Donate](#donate)
 - [First Response - Distressed Animal](#first-response---distressed-animal)
-- [Fledglings](#fledglings)
 - [Humane Exclusion Service](#humane-exclusion-service)
 - [Humane Pest Control - Rats](#humane-pest-control---rats)
 - [If RP Only Left Voicemail](#if-rp-only-left-voicemail)
 - [Illegal for Public to Rehab](#illegal-for-public-to-rehab)
 - [Illegal to Relocate](#illegal-to-relocate)
 - [Meet in Goodwill Parking](#meet-in-goodwill-parking)
-- [Nestling Reunite](#nestling-reunite)
 - [Not in Our Service Area](#not-in-our-service-area)
+- [Opossum](#opossum)
+  - [Dollar bill size and larger (if uninjured)](#dollar-bill-size-and-larger-if-uninjured)
 - [Peafowl Deterrents](#peafowl-deterrents)
+- [Raccoon](#raccoon)
+  - [Baby (if uninjured)](#baby-if-uninjured)
+- [Skunks](#skunks)
+  - [Baby (if uninjured)](#baby-if-uninjured-1)
 - [Snake ID](#snake-id)
+- [Squirrel](#squirrel)
+  - [If they have not tried reuniting yet](#if-they-have-not-tried-reuniting-yet)
+  - [If found in the AM](#if-found-in-the-am)
+  - [If found in the late PM and it looks fine](#if-found-in-the-late-pm-and-it-looks-fine)
 - [Will You Treat the Animal or Just Kill It?](#will-you-treat-the-animal-or-just-kill-it)
 
 # After Hours
@@ -111,6 +125,30 @@ Thank you for reaching out about bees in your community. Here is a list of local
 - Tel: 3109242168
 - Email: leajohnson@yahoo.com
 
+# Bird
+
+## Nestling General
+
+Thank you for the pictures. This is a nestling _____. If you haven't done it yet, the best thing you can do for it is try to reunite the baby back with its parents. The parents are able to provide round the clock care for the baby and they do a better job of taking care of it than we do. Please follow this flowchart.
+
+[insert [Baby Bird Flow Chart](assets/pdf/Baby-Bird-Flow-Chart-2021.pdf)]
+
+## Nestling Reunite
+
+Since this a nestling, the bird’s legs might not be strong enough to walk on its own yet. We advise you to try and re-nest the bird to see if its parents are still around. Please get a small container such as a box, poke holes in it and line it with tissue paper and some twigs or leaves. Make sure to poke some holes on the bottom of the box. Place the makeshift nest with the baby bird on a nearby tree or tall bush - somewhere sturdy. You can tape the makeshift nest or use zip ties if you have to. The mom would make that her nest and take care of her baby from it. You may watch from a distance to see if any birds come back to the makeshift nest, but if you are too close the parents will be too scared to return. Parents only come back for a quick second to feed their babies then leave, so do not be alarmed if you do not see them. Please do not feed the baby and do not check up on it often as this will scare the parents away. Please let us know if the baby’s condition changes or if you have any other questions.
+
+## Fledgling Response 1
+
+Thank you for the pictures. This is a fledgling _____. This is the age that it hops out of the nest and is learning how to fly. Fledglings stay on the ground for about 2 weeks before they gain the muscles and learn to fly away. The parents are still around to feed it and take care of it. It is best to put it back in a bush or tree near where you found it and leave it alone so the parents can continue to care for it. If you are worried about cats and other animals getting to the bird, you can place in the bushes so it can hide. You can also make a makeshift nest using a shoebox or basket (no more than 3 inches deep) and attach it to a nearby tree using some duct tape or rope. This will help the fledgling for a little while, but the fledgling will eventually hop out of the makeshift nest. Parents only come for a quick second to feed their babies then leave, so do not be alarmed if you do not see them. Please, do not feed the baby and do not check up on it often as this will scare the parents away, but please let us know if the fledgling's attitude changes or if you have any other questions.
+
+## Fledgling Response 2
+
+Thank you for the pictures. This is a fledgling. At this age they start hopping out of their nest and learning how to fly. These fledglings may stay on the ground for up to 2 weeks before they gain the muscles and learn to fly away. The parents are still around to feed and hydrate it and take care of it but this only take a few seconds so it’s easy to miss. Please, do not feed the baby and do not check up on it often as this will scare the parents away, but please let us know if the fledgling's condition deteriorates, if it is closing its eyes for long periods, or if it can no longer sit up. You should release it back under some or natural covering as close as you can near where you found it.
+
+## Window Strike Bird (with no obvious injuries)
+
+`PENDING REVISION UPDATES`
+
 # Bobcat Info
 
 Thank you for reaching out about bobcats in your community. This flyer includes information and helpful tips: https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bobcat.pdf
@@ -180,10 +218,6 @@ Hello, thank you for contacting the Pasadena Humane Wildlife Helpline. This is n
 
 Thank you for your help with this and we will assist you as soon as we are able.
 
-# Fledglings
-
-Thank you for the pictures. This is a fledgling. At this age they start hopping out of their nest and learning how to fly. These fledglings may stay on the ground for up to 2 weeks before they gain the muscles and learn to fly away. The parents are still around to feed and hydrate it and take care of it but this only take a few seconds so it’s easy to miss. Please, do not feed the baby and do not check up on it often as this will scare the parents away, but please let us know if the fledgling's condition deteriorates, if it is closing its eyes for long periods, or if it can no longer sit up. You should release it back under some or natural covering as close as you can near where you found it.
-
 # Humane Exclusion Service
 
 Hello, thanks for reaching out about conflicts with wildlife. The Pasadena Humane Wildlife Program is currently piloting a humane wildlife exclusion service where we help residents and business owners with nuisance wildlife issues as an alternative to conventional pest control companies which often trap and euthanize wildlife. It's important for you to know that we do not trap and relocate wildlife. If you have an animal living in your walls, attic, or under your house, we provide free advice after an initial inspection. This allows us to give precise and accurate advice that is specific to your needs. All situations are different, and we want to find the best solution for you. The initial inspection cost for a site visit is $145. You can find a detailed breakdown of services on our website https://pasadenahumane.org/services/wildlife/humane-wildlife-exclusion/
@@ -228,10 +262,6 @@ We have two reserved parking spots in the South East section of the Goodwill par
 
 **NOTE:** These images are saved in the Helpline iPhone/iPad's notes.
 
-# Nestling Reunite
-
-Since this a nestling, the bird’s legs might not be strong enough to walk on its own yet. We advise you to try and re-nest the bird to see if its parents are still around. Please get a small container such as a box, poke holes in it and line it with tissue paper and some twigs or leaves. Make sure to poke some holes on the bottom of the box. Place the makeshift nest with the baby bird on a nearby tree or tall bush - somewhere sturdy. You can tape the makeshift nest or use zip ties if you have to. The mom would make that her nest and take care of her baby from it. You may watch from a distance to see if any birds come back to the makeshift nest, but if you are too close the parents will be too scared to return. Parents only come back for a quick second to feed their babies then leave, so do not be alarmed if you do not see them. Please do not feed the baby and do not check up on it often as this will scare the parents away. Please let us know if the baby’s condition changes or if you have any other questions.
-
 # Not in Our Service Area
 
 Hello, thank you for contacting the Pasadena Humane Wildlife Helpline. Unfortunately, we are only allowed to accept animals from inside our 11 service cities. You can read more about it here: https://pasadenahumane.org/services/animal-care-and-control/animal-control
@@ -241,6 +271,18 @@ We suggest finding another rehabilitation center here: https://wildlife.ca.gov/C
 This is also a list of animal shelters in Los Angeles County and can help you find your appropriate contact for animal control services: https://acwm.lacounty.gov/animal-control-shelter-services/
 
 You may also try contacting your local exotic veterinary clinic.
+
+# Opossum 
+
+## Dollar bill size and larger (if uninjured)
+
+This baby is fine to be on its own. This is the age that they fall off of mom's back and go venturing off on their own. You can place him back outside in a bush so he can continue exploring his surroundings and grow.
+
+*Examples of measuring with a dollar bill:*
+
+![opo dollar 1 image](assets/images/opossum-dollar-1.jpg)
+
+![opo dollar 2 image](assets/images/opossum-dollar-2.jpg)
 
 # Peafowl Deterrents
 
@@ -259,6 +301,18 @@ Thank you for reaching about peafowls in your community. This flyer includes inf
 
 - Sprinkle coyote urine (purchased at feed stores) around the perimeter of the property.
 
+# Raccoon
+
+## Baby (if uninjured)
+
+Place the baby in a shaded area near where it was found and place a laundry basket over the baby raccoon. This prevents other animals from taking it and keeps the baby out of danger. Play some baby raccoon calls on a speaker and wait a few hours. Raccoons are nocturnal, so they are more active at night. Leave the baby out overnight to see if the mom will come back for it. The mom is able to lift the basket over to retrieve the baby. Please let us know if the baby's attitude changes. If the baby is still there tomorrow morning, please contact us after 9am.
+
+# Skunks
+
+## Baby (if uninjured)
+
+Place the baby in a shaded area near where it was found and place a light laundry basket over the baby skunk. This prevents other animals from taking it and keeps the baby out of danger. Skunks are nocturnal, so they are more active at night but will try to find their babies in the day time. Leave the baby out overnight to see if the mom will come back for it. The mom is able to lift the basket over to retrieve the baby. Do not feed the baby or take it inside. Please let us know if the baby's attitude changes. If the baby is still there tomorrow morning, please contact us after 9am.
+
 # Snake ID
 
 Please review the following links to identify the species of snake. Gopher snakes are often mistaken for rattlesnakes although they are almost harmless and very beneficial pest control. Dangerous venomous snakes have a large, wide head with cat-eye pupils in their eyes, and large scales on their body.
@@ -268,6 +322,40 @@ https://californiaherps.com/identification/snakesid/common.html
 https://californiaherps.com/snakes/snakespics.html
 
 http://www.losangelessnakes.com
+
+# Squirrel
+
+## If they have not tried reuniting yet
+
+Hello, how long has it been since you've found the baby? Is it bleeding and are there any obvious injuries? Have you tried to reunite the baby with its parents?
+
+## If found in the AM
+
+Please place the baby in a shoebox and place the shoe box back where the baby was found. You can place a makeshift heating pad (warm rice-filled sock) in the box if you'd like. Using a speaker, play some baby squirrel calls. Play the call near the baby for a few hours and leave the baby alone to see if the parents will come back for it. If the baby's attitude changes for the worse or if the baby is still there by the end of the day at around 4 pm, please let us know.
+
+## If found in the late PM and it looks fine
+
+We would like to give the parents the chance to come back and take their baby. Since there are a few hours of daylight left, please place the baby in a shoebox and place the shoebox back where the baby was found. You can place a makeshift heating pad (warm rice-filled sock) in the box. Using a speaker, play some baby squirrel calls. Play the call near the baby for a few hours and leave the baby alone to see if the parents will come back for it. If the baby is still there when it is dark outside, you may bring the baby inside and place it in an enclosed box in a quiet area. Place the baby outside again tomorrow morning at around 7 or 8 am to try again. Please contact us after 9am if the baby is still there. Please do not feed the baby. If the baby's attitude changes for the worse please let us know.
+
+*Shoe box/container examples:*
+
+![shoebox image](assets/images/squirrel-reunite-shoebox.jpg)
+
+![basket image](assets/images/squirrel-reunite-basket.jpg)
+
+![jug image](assets/images/squirrel-reunite-jug.jpg)
+
+*Makeshift heating pad example:*
+
+![sock image](assets/images/squirrel-reunite-sock.jpg)
+
+*Reunited examples:*
+
+![squirrel reunited image](assets/images/squirrel-reunite-parent.jpg)
+
+[Squirrel reunited video # 1](assets/videos/squirrel-reunite-1.MOV)
+
+[Squirrel reunited video # 2](assets/videos/squirrel-reunite-2.MOV)
 
 # Will You Treat the Animal or Just Kill It?
 

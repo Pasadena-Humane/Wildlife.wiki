@@ -116,6 +116,6 @@ Click the `Preview` tab to see a preview of how the page will be displayed.
 
 ![edit message image](assets/screenshots/github-edit-message.png)
 
-4. Click Save page. Your edits are now live!
+4. Click `Save page`. Your edits are now live!
 
 ![save page image](assets/screenshots/github-save-page-button.png)

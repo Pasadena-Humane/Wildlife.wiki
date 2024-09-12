@@ -132,13 +132,19 @@ Examples in [Fledglings](Fledglings).
 
 ![squirrel reunited image](assets/images/squirrel-reunite-parent.jpg)
 
-[Squirrel reunited video # 1](assets/videos/squirrel-reunite-1.MOV)
+[Squirrel reunited video # 1](assets/videos/squirrel-reunite-1.MOV) (click to download)
 
-[Squirrel reunited video # 2](assets/videos/squirrel-reunite-2.MOV)
+[Squirrel reunited video # 2](assets/videos/squirrel-reunite-2.MOV) (click to download)
 
 **Opossum dollar bill size and larger (if uninjured):**
 
 > "This baby is fine to be on its own. This is the age that they fall off of mom's back and go venturing off on their own. You can place him back outside in a bush so he can continue exploring his surroundings and grow."
+
+*Examples of measuring with a dollar bill:*
+
+![opo dollar 1 image](assets/images/opossum-dollar-1.jpg)
+
+![opo dollar 2 image](assets/images/opossum-dollar-2.jpg)
 
 **Raccoon (if uninjured):**
 
