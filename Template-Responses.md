@@ -34,7 +34,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 - [Peafowl Deterrents](#peafowl-deterrents)
 - [Raccoon](#raccoon)
   - [Baby (if uninjured)](#baby-if-uninjured)
-- [Skunks](#skunks)
+- [Skunk](#skunk)
   - [Baby (if uninjured)](#baby-if-uninjured-1)
 - [Snake ID](#snake-id)
 - [Squirrel](#squirrel)
@@ -136,6 +136,10 @@ Thank you for the pictures. This is a nestling _____. If you haven't done it yet
 ## Nestling Reunite
 
 Since this a nestling, the bird’s legs might not be strong enough to walk on its own yet. We advise you to try and re-nest the bird to see if its parents are still around. Please get a small container such as a box, poke holes in it and line it with tissue paper and some twigs or leaves. Make sure to poke some holes on the bottom of the box. Place the makeshift nest with the baby bird on a nearby tree or tall bush - somewhere sturdy. You can tape the makeshift nest or use zip ties if you have to. The mom would make that her nest and take care of her baby from it. You may watch from a distance to see if any birds come back to the makeshift nest, but if you are too close the parents will be too scared to return. Parents only come back for a quick second to feed their babies then leave, so do not be alarmed if you do not see them. Please do not feed the baby and do not check up on it often as this will scare the parents away. Please let us know if the baby’s condition changes or if you have any other questions.
+
+*More details in the [Nestling Reunite Script](Nestling-Reunite-Script).*
+
+*More details in [Making a Nest](Making-a-Nest).*
 
 ## Fledgling Response 1
 
@@ -307,7 +311,7 @@ Thank you for reaching about peafowls in your community. This flyer includes inf
 
 Place the baby in a shaded area near where it was found and place a laundry basket over the baby raccoon. This prevents other animals from taking it and keeps the baby out of danger. Play some baby raccoon calls on a speaker and wait a few hours. Raccoons are nocturnal, so they are more active at night. Leave the baby out overnight to see if the mom will come back for it. The mom is able to lift the basket over to retrieve the baby. Please let us know if the baby's attitude changes. If the baby is still there tomorrow morning, please contact us after 9am.
 
-# Skunks
+# Skunk
 
 ## Baby (if uninjured)
 
@@ -353,9 +357,9 @@ We would like to give the parents the chance to come back and take their baby. S
 
 ![squirrel reunited image](assets/images/squirrel-reunite-parent.jpg)
 
-[Squirrel reunited video # 1](assets/videos/squirrel-reunite-1.MOV)
+[Squirrel reunited video # 1](assets/videos/squirrel-reunite-1.MOV) (click to download)
 
-[Squirrel reunited video # 2](assets/videos/squirrel-reunite-2.MOV)
+[Squirrel reunited video # 2](assets/videos/squirrel-reunite-2.MOV) (click to download)
 
 # Will You Treat the Animal or Just Kill It?
 

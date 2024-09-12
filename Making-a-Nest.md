@@ -11,6 +11,7 @@ This guide is sourced from multiple organizations/websites.
 - [Birdsanctuary.kbs.msu.edu](#birdsanctuarykbsmsuedu)
 - [Tufts Wildlife Clinic](#tufts-wildlife-clinic)
 - [DO NOT DISTURB MESSAGING](#do-not-disturb-messaging)
+- [Makeshift Nest Photos](#makeshift-nest-photos)
 
 # PETA
 
@@ -105,3 +106,73 @@ To make a replacement nest, take something like a cardboard box, basket, Cool Wh
 Birds are wildlife and taking a native bird from the wild is illegal without specific permitting from the state or federal government. Nature may seem harsh at times, yet only the strongest specimens survive. Birds will lay many eggs, so that there are more babies that may survive. Only 20% of birds will make it through their first year, and that’s all part of the circle of life. You can help by planting bird and insect friendly native plants in your own backyard! This will give the birds more options of food for feeding their young. Also, keep your pet cat indoors. [The American Bird Conservancy](https://abcbirds.org/program/cats-indoors/cats-and-birds/) reports that "in the United States alone, outdoor cats kill approximately 2.4 billion birds every year.”
 
 Again, stop and think before moving a baby bird, this could be more harmful then helpful!
+
+# Makeshift Nest Photos
+
+![assets/images/makeshift-nest-1.jpg](assets/images/makeshift-nest-1.jpg)
+
+![assets/images/makeshift-nest-2.jpg](assets/images/makeshift-nest-2.jpg)
+
+![assets/images/makeshift-nest-3.jpg](assets/images/makeshift-nest-3.jpg)
+
+![assets/images/makeshift-nest-4.jpg](assets/images/makeshift-nest-4.jpg)
+
+![assets/images/makeshift-nest-5.jpg](assets/images/makeshift-nest-5.jpg)
+
+![assets/images/makeshift-nest-6.jpg](assets/images/makeshift-nest-6.jpg)
+
+![assets/images/makeshift-nest-7.jpg](assets/images/makeshift-nest-7.jpg)
+
+![assets/images/makeshift-nest-8.jpg](assets/images/makeshift-nest-8.jpg)
+
+![assets/images/makeshift-nest-9.jpg](assets/images/makeshift-nest-9.jpg)
+
+![assets/images/makeshift-nest-10.jpg](assets/images/makeshift-nest-10.jpg)
+
+![assets/images/makeshift-nest-11.jpg](assets/images/makeshift-nest-11.jpg)
+
+![assets/images/makeshift-nest-12.jpg](assets/images/makeshift-nest-12.jpg)
+
+![assets/images/makeshift-nest-13.jpg](assets/images/makeshift-nest-13.jpg)
+
+![assets/images/makeshift-nest-14.jpg](assets/images/makeshift-nest-14.jpg)
+
+![assets/images/makeshift-nest-15.jpg](assets/images/makeshift-nest-15.jpg)
+
+![assets/images/makeshift-nest-16.jpg](assets/images/makeshift-nest-16.jpg)
+
+![assets/images/makeshift-nest-17.jpg](assets/images/makeshift-nest-17.jpg)
+
+![assets/images/makeshift-nest-18.jpg](assets/images/makeshift-nest-18.jpg)
+
+![assets/images/makeshift-nest-19.jpg](assets/images/makeshift-nest-19.jpg)
+
+![assets/images/makeshift-nest-20.jpg](assets/images/makeshift-nest-20.jpg)
+
+![assets/images/makeshift-nest-21.jpg](assets/images/makeshift-nest-21.jpg)
+
+![assets/images/makeshift-nest-22.jpg](assets/images/makeshift-nest-22.jpg)
+
+![assets/images/makeshift-nest-23.jpg](assets/images/makeshift-nest-23.jpg)
+
+![assets/images/makeshift-nest-24.jpg](assets/images/makeshift-nest-24.jpg)
+
+![assets/images/makeshift-nest-25.jpg](assets/images/makeshift-nest-25.jpg)
+
+![assets/images/makeshift-nest-26.jpg](assets/images/makeshift-nest-26.jpg)
+
+![assets/images/makeshift-nest-27.jpg](assets/images/makeshift-nest-27.jpg)
+
+![assets/images/makeshift-nest-28.jpg](assets/images/makeshift-nest-28.jpg)
+
+![assets/images/makeshift-nest-29.jpg](assets/images/makeshift-nest-29.jpg)
+
+![assets/images/makeshift-nest-30.jpg](assets/images/makeshift-nest-30.jpg)
+
+![assets/images/makeshift-nest-31.jpg](assets/images/makeshift-nest-31.jpg)
+
+![assets/images/makeshift-nest-32.jpg](assets/images/makeshift-nest-32.jpg)
+
+![assets/images/makeshift-nest-33.jpg](assets/images/makeshift-nest-33.jpg)
+
+![assets/images/makeshift-nest-34.jpg](assets/images/makeshift-nest-34.jpg)

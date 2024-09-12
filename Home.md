@@ -41,6 +41,12 @@ The Wiki is hosted on GitHub. If you are new to it, here are some tips on [navig
 
 :deer: [Deer](assets/pdf/WildlifeFlyers-Deer.pdf)
 
+:bird: [Fledglings](Fledglings)
+
+:bird: [Flow Chart - Baby Bird](assets/pdf/Baby-Bird-Flow-Chart-2021.pdf)
+
+:paw_prints: [Flow Chart - Mammal](assets/pdf/Baby-Mammal-Flow-Chart-2021.pdf)
+
 :paw_prints: [Opossum](assets/pdf/WildlifeFlyers-Opossum.pdf)
 
 :bird: [Peafowl](assets/pdf/WildlifeFlyers-Peafowl.pdf)
