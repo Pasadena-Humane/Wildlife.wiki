@@ -7,6 +7,7 @@
   - [3. Quick Links](#3-quick-links)
   - [4. GitHub Search Bar](#4-github-search-bar)
 - [Issues](#issues)
+- [Edit the Wiki](#edit-the-wiki)
 
 # Overview
 
@@ -88,3 +89,33 @@ Click `New issue`.
 Fill out the title, description, and then click `Submit new issue`.
 
 ![new issue submit image](assets/screenshots/github-new-issue-submit.png)
+
+# Edit the Wiki
+
+The simplest way to edit is to make the changes within the GitHub repository.
+
+1. Go to the page you want to edit. In the top-right corner, click `Edit`.
+
+![edit button image](assets/screenshots/github-edit-button.png)
+
+2. You will be taken to the editing page. 
+
+![edit page image](assets/screenshots/github-editing.png)
+
+By default, you will be in the `Write` tab. Notice we use [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) as the formatting language (similar to Slack). Use the formatting toolbar if you are unfamiliar with Markdown.
+
+![write tab image](assets/screenshots/github-write-markdown.png)
+
+Click the `Preview` tab to see a preview of how the page will be displayed.
+
+![preview tab image](assets/screenshots/github-preview.png)
+
+**NOTE:** Images embedded with relative links will not display in `Preview` (they will display normally once live). However, images embedded with absolute links will display in `Preview` (i.e., dragging & dropping or copying & pasting images into the page content box).
+
+3. Before saving your edits, it is good practice to write an `Edit message`. This helps keep track of edits and is useful when reviewing the [history of changes](https://docs.github.com/en/communities/documenting-your-project-with-wikis/viewing-a-wikis-history-of-changes).
+
+![edit message image](assets/screenshots/github-edit-message.png)
+
+4. Click Save page. Your edits are now live!
+
+![save page image](assets/screenshots/github-save-page-button.png)
