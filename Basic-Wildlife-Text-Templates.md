@@ -116,6 +116,26 @@ Examples in [Fledglings](Fledglings).
 
 > "We would like to give the parents the chance to come back and take their baby. Since there are a few hours of daylight left, please place the baby in a shoebox and place the shoebox back where the baby was found. You can place a makeshift heating pad (warm rice-filled sock) in the box. Using a speaker, play some baby squirrel calls. Play the call near the baby for a few hours and leave the baby alone to see if the parents will come back for it. If the baby is still there when it is dark outside, you may bring the baby inside and place it in an enclosed box in a quiet area. Place the baby outside again tomorrow morning at around 7 or 8 am to try again. Please contact us after 9am if the baby is still there. Please do not feed the baby. If the baby's attitude changes for the worse please let us know."
 
+*Shoe box/container examples:*
+
+![shoebox image](assets/images/squirrel-reunite-shoebox.jpg)
+
+![basket image](assets/images/squirrel-reunite-basket.jpg)
+
+![jug image](assets/images/squirrel-reunite-jug.jpg)
+
+*Makeshift heating pad example:*
+
+![sock image](assets/images/squirrel-reunite-sock.jpg)
+
+*Reunited examples:*
+
+![squirrel reunited image](assets/images/squirrel-reunite-parent.jpg)
+
+[Squirrel reunited video # 1](assets/videos/squirrel-reunite-1.MOV)
+
+[Squirrel reunited video # 2](assets/videos/squirrel-reunite-2.MOV)
+
 **Opossum dollar bill size and larger (if uninjured):**
 
 > "This baby is fine to be on its own. This is the age that they fall off of mom's back and go venturing off on their own. You can place him back outside in a bush so he can continue exploring his surroundings and grow."
