@@ -33,29 +33,29 @@ The Wiki is hosted on GitHub. If you are new to it, here are some tips on [navig
 
 # Flyers
 
-:bear: [Bear](assets/pdf/WildlifeFlyers-Bear.pdf)
+:bear: [Bear](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bear.pdf)
 
-:cat: [Bobcat](assets/pdf/WildlifeFlyers-Bobcat.pdf)
+:cat: [Bobcat](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bobcat.pdf)
 
-:wolf: [Coyote](assets/pdf/WildlifeFlyers-Coyote.pdf)
+:wolf: [Coyote](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Coyote.pdf)
 
-:deer: [Deer](assets/pdf/WildlifeFlyers-Deer.pdf)
+:deer: [Deer](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Deer.pdf)
 
 :bird: [Fledglings](Fledglings)
 
-:bird: [Flow Chart - Baby Bird](assets/pdf/Baby-Bird-Flow-Chart-2021.pdf)
+:bird: [Flow Chart - Baby Bird](https://pasadenahumane.org/wp-content/uploads/2021/02/Baby-Bird-Flow-Chart_2021.pdf)
 
-:paw_prints: [Flow Chart - Mammal](assets/pdf/Baby-Mammal-Flow-Chart-2021.pdf)
+:paw_prints: [Flow Chart - Mammal](https://pasadenahumane.org/wp-content/uploads/2021/02/Found_Mammal_Flow_Chart_2021.pdf)
 
-:paw_prints: [Opossum](assets/pdf/WildlifeFlyers-Opossum.pdf)
+:paw_prints: [Opossum](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Opossum.pdf)
 
-:bird: [Peafowl](assets/pdf/WildlifeFlyers-Peafowl.pdf)
+:bird: [Peafowl](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Peafowl.pdf)
 
-:paw_prints: [Raccoon](assets/pdf/WildlifeFlyers-Raccoon.pdf)
+:paw_prints: [Raccoon](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Raccoon.pdf)
 
-:snake: [Rattlesnake](assets/pdf/WildlifeFlyers-Rattlesnake.pdf)
+:snake: [Rattlesnake](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Rattlesnake.pdf)
 
-:skunk: [Skunk](assets/pdf/WildlifeFlyers-Skunk.pdf)
+:skunk: [Skunk](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Skunk.pdf)
 
 # Issues
 
