@@ -17,18 +17,18 @@
 <details>
   <summary>Flyers</summary>
 
-<br>[Bear](assets/pdf/WildlifeFlyers-Bear.pdf)</br>
-<br>[Bobcat](assets/pdf/WildlifeFlyers-Bobcat.pdf)</br>
-<br>[Coyote](assets/pdf/WildlifeFlyers-Coyote.pdf)</br>
-<br>[Deer](assets/pdf/WildlifeFlyers-Deer.pdf)</br>
+<br>[Bear](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bear.pdf)</br>
+<br>[Bobcat](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bobcat.pdf)</br>
+<br>[Coyote](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Coyote.pdf)</br>
+<br>[Deer](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Deer.pdf)</br>
 <br>[Fledglings](Fledglings)</br>
-<br>[Flow Chart - Baby Bird](assets/pdf/Baby-Bird-Flow-Chart-2021.pdf)</br>
-<br>[Flow Chart - Mammal](assets/pdf/Baby-Mammal-Flow-Chart-2021.pdf)</br>
-<br>[Opossum](assets/pdf/WildlifeFlyers-Opossum.pdf)</br>
-<br>[Peafowl](assets/pdf/WildlifeFlyers-Peafowl.pdf)</br>
-<br>[Raccoon](assets/pdf/WildlifeFlyers-Raccoon.pdf)</br>
-<br>[Rattlesnake](assets/pdf/WildlifeFlyers-Rattlesnake.pdf)</br>
-<br>[Skunk](assets/pdf/WildlifeFlyers-Skunk.pdf)</br>
+<br>[Flow Chart - Baby Bird](https://pasadenahumane.org/wp-content/uploads/2021/02/Baby-Bird-Flow-Chart_2021.pdf)</br>
+<br>[Flow Chart - Mammal](https://pasadenahumane.org/wp-content/uploads/2021/02/Found_Mammal_Flow_Chart_2021.pdf)</br>
+<br>[Opossum](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Opossum.pdf)</br>
+<br>[Peafowl](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Peafowl.pdf)</br>
+<br>[Raccoon](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Raccoon.pdf)</br>
+<br>[Rattlesnake](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Rattlesnake.pdf)</br>
+<br>[Skunk](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Skunk.pdf)</br>
 </details>
 
 <details>
