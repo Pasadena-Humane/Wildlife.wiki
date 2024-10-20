@@ -9,7 +9,6 @@ Sourced from: [California Department of Fish and Wildlife](https://wildlife.ca.g
 
 |County|City|Name|Phone|Mammals|Bird|Amphibian-Reptile|Notes|
 |------|----|----|-----|-------|----|-----------------|-----|
-|County|City|Name|Phone|Mammals|Bird|Amphibian-Reptile|Notes|
 |Alameda|Castro Valley|Bay Area Turtle and Tortoises|(510) 886-2946|No|No|Yes|Turtles and tortoises only|
 |Alameda|Hayward|Sulphur Creek Nature Center(opens in new tab)|(510) 881-6747|Yes|Yes|No||
 |Alameda|Newark|Ohlone Humane Society(opens in new tab)|(510) 797-9449|Yes|Yes|Yes||
