@@ -13,6 +13,7 @@ The Wiki is hosted on GitHub. If you are new to it, here are some tips on [navig
 
 # Guides
 
+- [Referrals](Referrals)
 - [Template Responses](Template-Responses)
 - [Training Guides](Training-Guides)
 - [Wildlife Conflict Guide (WCG)](Wildlife-Conflict-Guide)
