@@ -22,6 +22,8 @@ The Wiki is hosted on GitHub. If you are new to it, here are some tips on [navig
 
 :hospital: [How to Admit a Patient](WRMD-How-to-Admit-a-Patient) 
 
+:world_map: [How to Check Service Area](How-to-Check-Service-Area)
+
 :clipboard: [How to Fill Out the Helpline Log](How-to-Fill-Out-the-Helpline-Log)
 
 :package: [How to Intake Dropped Off Animals](How-to-Intake-Dropped-Off-Animals)
