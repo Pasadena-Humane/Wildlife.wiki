@@ -1,3 +1,5 @@
+Below are the contacts for California wildlife facilities and animal shelters.
+
 **Contents**
 
 - [Wildlife Rehabilitation Facilities](#wildlife-rehabilitation-facilities)
