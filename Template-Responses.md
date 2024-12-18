@@ -4,7 +4,6 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 
 - [After Hours](#after-hours)
 - [Animals in Crawl Spaces/Attics/Eviction](#animals-in-crawl-spacesatticseviction)
-- [Animals Welfare Above All Else](#animals-welfare-above-all-else)
 - [Avian Influenza](#avian-influenza)
 - [Bear Info](#bear-info)
 - [Bee Keepers](#bee-keepers)
@@ -58,11 +57,7 @@ We will respond to your message when we return. In most cases, it is best to ref
 
 # Animals in Crawl Spaces/Attics/Eviction
 
-Use towels soaked in apple cider vinegar or cayenne pepper diluted in water. Place them in a can with the rag sticking half in and half out so the smell can dissipate into the air. Place the can in the crawl space/den before nightfall. Use radios and motion detected lights in den areas as well. This should drive the animals out. To ensure the animal has left, place flour or baby powder outside the entrance and look for animal prints. Be cautious during spring and summer, as there may be a litter of young that cannot escape. Once the animal has left, seal all entrance points.
-
-# Animals Welfare Above All Else
-
-Our policy is to put the animals welfare above all else, and that includes refusing to put it through unnecessary trauma and stress. This is likely what what would happen if we were to send someone to go out and chase and attempt to capture an animal that is still reasonably mobile. As stated before, please let us know if and when it is no longer ambulatory and we can reassess and determine what is best for this animal. 
+see: Humane Exclusion
 
 # Avian Influenza
 
@@ -70,9 +65,9 @@ Due to the increase of Highly Pathogenic Avian Influenza (HPAI) cases, we are ad
 
 1. **Not Gravely Injured Waterfowls**
 
-   Our policy is to only intervene when absolutely necessary, especially with highly stress-prone species. There is also a highly pathogenic avian influenza throughout California, so we are even MORE careful about which birds we are admitting. It has been detected in mainly waterfowl and some scavenging species (like raptors and corvids). Since the condition of this animal is not severe enough to necessitate humane euthanasia, we recommend the animal be left alone. We would like to give it the opportunity to recover on its own. If its condition deteriorates further, please contact us again. You may also contact IBR (International Bird Rescue) to see if they have the capacity to intake it.
+   Our policy is to only intervene when absolutely necessary, especially with highly stress-prone species. There is also a highly pathogenic avian influenza throughout California, so we are even MORE careful about which birds we are admitting. It has been detected in mainly waterfowl and some scavenging species (like raptors and corvids). Since the condition of this animal is not severe enough to necessitate humane euthanasia, we recommend the animal be left alone. We would like to give it the opportunity to recover on its own. If its condition deteriorates further, please contact us again. You may also contact IBR (International Bird Rescue) at (310) 514-2573 to see if they have the capacity to intake it.
 
-2. **Orphaned Waterfowl (not including Mallards)**
+2. **Healthy Orphaned Waterfowl (not including Mallards)**
 
    a. Try to REUNITE
    b. Intake if reunion was unsuccessful
