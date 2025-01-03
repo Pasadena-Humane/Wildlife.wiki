@@ -39,6 +39,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
   - [If they have not tried reuniting yet](#if-they-have-not-tried-reuniting-yet)
   - [If found in the AM](#if-found-in-the-am)
   - [If found in the late PM and it looks fine](#if-found-in-the-late-pm-and-it-looks-fine)
+- [Update on Animal](#update-on-animal)
 - [Will You Treat the Animal or Just Kill It?](#will-you-treat-the-animal-or-just-kill-it)
 
 # After Hours
@@ -345,6 +346,14 @@ We would like to give the parents the chance to come back for their baby. Since 
 [Squirrel reunited video # 1](assets/videos/squirrel-reunite-1.MOV) (click to download)
 
 [Squirrel reunited video # 2](assets/videos/squirrel-reunite-2.MOV) (click to download)
+
+# Update on Animal
+
+Hello, for updates please email wildlife@pasadenahumane.org. Please include your name, phone number, address the animal was found, and animal ID number. 
+
+Your ID # is 
+
+Please allow 3-7 days during the busy spring and summer season for a response as our staff primarily attends to the direct care of incoming patients.
 
 # Will You Treat the Animal or Just Kill It? Euthanasia questions
 
