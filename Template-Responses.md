@@ -250,13 +250,11 @@ Thank you very much for your willingness to transport this animal! Since you wil
 
 Please head to the Goodwill parking lot just behind Pasadena Humane: 340 S Fair Oaks, Pasadena, CA 91105
 
-We have two reserved parking spots in the South East section of the Goodwill parking lot for our Wildlife Department. The final image shows the main entrance (in green)  which gives you access to ARC and foster office and where you will be dropping off (in blue). Stay in your car when you arrive and text this number. Someone will be out to meet you as soon as they are available. Thank you for your willingness to help our wild neighbors!
+We have two reserved parking spots in the southeast section of the Goodwill parking lot for our Wildlife Department. Stay in your car when you arrive and text this number. Someone will be out to meet you as soon as they are available. Thank you for your willingness to help our wild neighbors!
 
 ![goodwill aerial image](assets/images/goodwill-aerial-circle.jpg)
 
 ![goodwill sign image](assets/images/goodwill-parking-sign.jpg)
-
-**NOTE:** These images are saved in the Helpline iPhone/iPad's notes.
 
 # Not in Our Service Area
 
