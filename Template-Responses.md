@@ -351,7 +351,7 @@ Hello, for updates please email wildlife@pasadenahumane.org. Please include your
 
 Your ID # is 
 
-Please allow 3-7 days during the busy spring and summer season for a response as our staff primarily attends to the direct care of incoming patients.
+Please allow at least 7 days for a response as our staff primarily attends to the direct care of incoming patients.
 
 # Will You Treat the Animal or Just Kill It? Euthanasia questions
 
