@@ -98,7 +98,9 @@ Examples in [Fledglings](Fledglings).
 
 **Window Strike Bird (with no obvious injuries):**
 
-`PENDING REVISION UPDATES`
+*Okay to admit for supportive care.*
+
+Thank you for the information. We will dispatch an Animal Control Officer for pick-up.
 
 ## Mammals
 

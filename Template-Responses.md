@@ -142,7 +142,9 @@ Thank you for the pictures. This is a fledgling. At this age they start hopping 
 
 ## Window Strike Bird (with no obvious injuries)
 
- Okay to admit for supportive care
+*Okay to admit for supportive care.*
+
+Thank you for the information. We will dispatch an Animal Control Officer for pick-up.
 
 # Bobcat Info
 
