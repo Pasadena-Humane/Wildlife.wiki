@@ -46,7 +46,7 @@ Only admit animals after a tech. has approved.
 **b. Ask for their name and the address the animal is located**
 1. Ask if they are willing to stay and watch the animal, or place in box when appropriate
     - If not, ask for exact location (under tree, on sidewalk, etc.)
-2. Call dispatch (x102) and let them know they need to pick up the animal 
+2. Call dispatch (x970) and let them know they need to pick up the animal 
     - Anissia wants a screenshot text- make sure she replies back, if she doesn't in about 15min, call dispatch to make sure the call got put in
 3. Provide dispatch with:
     - Type of animal getting picked up
