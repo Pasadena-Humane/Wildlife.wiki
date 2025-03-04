@@ -57,7 +57,7 @@ We will respond to your message when we return. In most cases, it is best to ref
 
 # Animals in Crawl Spaces/Attics/Eviction
 
-see: Humane Exclusion
+See [Humane Exclusion Service](#humane-exclusion-service).
 
 # Avian Influenza
 
