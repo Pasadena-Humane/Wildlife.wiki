@@ -36,7 +36,6 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
   - [Baby (if uninjured)](#baby-if-uninjured-1)
 - [Snake ID](#snake-id)
 - [Squirrel](#squirrel)
-  - [If they have not tried reuniting yet](#if-they-have-not-tried-reuniting-yet)
   - [If found in the AM](#if-found-in-the-am)
   - [If found in the late PM and it looks fine](#if-found-in-the-late-pm-and-it-looks-fine)
 - [Update on Animal](#update-on-animal)
