@@ -52,7 +52,7 @@ Hello, thank you for contacting the Pasadena Humane Wildlife Helpline. It seems 
 5. Approximately how big is the animal?
 6. How long have you been observing it?
 
-We will respond to your message when we return. In most cases, it is best to refrain from intervention until a wildlife expert is available. Please see our website for information about baby animals and other wildlife concerns at https://pasadenahumane.org/services/wildlife/. For urgent help outside of our normal hours you may contact (626) 792-7151 x970.
+We will respond to your message when we return. In most cases, it is best to refrain from intervention until a wildlife expert is available. Please see our website for information about baby animals and other wildlife concerns at pasadenahumane.org/services/wildlife/. For urgent help outside of our normal hours you may contact (626) 792-7151 x970.
 
 # Animals in Crawl Spaces/Attics/Eviction
 
@@ -60,7 +60,7 @@ See [Humane Exclusion Service](#humane-exclusion-service).
 
 # Avian Influenza
 
-Due to the increase of Highly Pathogenic Avian Influenza (HPAI) cases, we are admitting waterfowl for euthanasia only. You can read more about HPAI here https://calepa.ca.gov/disaster/ainfluenza/
+Due to the increase of Highly Pathogenic Avian Influenza (HPAI) cases, we are admitting waterfowl for euthanasia only. You can read more about HPAI here calepa.ca.gov/disaster/ainfluenza/
 
 1. **Not Gravely Injured Waterfowls**
 
@@ -73,7 +73,7 @@ Due to the increase of Highly Pathogenic Avian Influenza (HPAI) cases, we are ad
 
 # Bear Info
 
-Thank you for reaching out about bears in your community. This flyer includes information and helpful tips: https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bear.pdf
+Thank you for reaching out about bears in your community. This flyer includes information and helpful tips: pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bear.pdf
 
 Bears are native wildlife and are free to roam as determined under the jurisdiction of the Department of Fish and Wildlife; Pasadena Humane is not authorized to trap or relocate them. They are also a valuable part of our ecosystem. We are not authorized to intervene with bears without the direction of Fish and Wildlife.
 
