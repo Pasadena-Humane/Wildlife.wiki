@@ -53,7 +53,6 @@ Hello, thank you for contacting the Pasadena Humane Wildlife Helpline. It seems 
 6. How long have you been observing it?
 
 We will respond to your message when we return. In most cases, it is best to refrain from intervention until a wildlife expert is available. Please see our website for information about baby animals and other wildlife concerns at `https://pasadenahumane.org/services/wildlife/`. For urgent help outside of our normal hours you may contact `(626) 792-7151 x970`.
-We will respond to your message when we return. In most cases, it is best to refrain from intervention until a wildlife expert is available. Please see our website for information about baby animals and other wildlife concerns at pasadenahumane.org/services/wildlife/. For urgent help outside of our normal hours you may contact (626) 792-7151 x970.
 
 # Animals in Crawl Spaces/Attics/Eviction
 
@@ -62,7 +61,6 @@ See [Humane Exclusion Service](#humane-exclusion-service).
 # Avian Influenza
 
 Due to the increase of Highly Pathogenic Avian Influenza (HPAI) cases, we are admitting waterfowl for euthanasia only. You can read more about HPAI here `https://calepa.ca.gov/disaster/ainfluenza/`
-Due to the increase of Highly Pathogenic Avian Influenza (HPAI) cases, we are admitting waterfowl for euthanasia only. You can read more about HPAI here calepa.ca.gov/disaster/ainfluenza/
 
 1. **Not Gravely Injured Waterfowls**
 
@@ -71,12 +69,12 @@ Due to the increase of Highly Pathogenic Avian Influenza (HPAI) cases, we are ad
 2. **Healthy Orphaned Waterfowl (not including Mallards)**
 
    a. Try to REUNITE
+
    b. Intake if reunion was unsuccessful
 
 # Bear Info
 
 Thank you for reaching out about bears in your community. This flyer includes information and helpful tips: `https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bear.pdf`
-Thank you for reaching out about bears in your community. This flyer includes information and helpful tips: pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bear.pdf
 
 Bears are native wildlife and are free to roam as determined under the jurisdiction of the Department of Fish and Wildlife; Pasadena Humane is not authorized to trap or relocate them. They are also a valuable part of our ecosystem. We are not authorized to intervene with bears without the direction of Fish and Wildlife.
 
@@ -122,7 +120,7 @@ Thank you for reaching out about bees in your community. Here is a list of local
 - Tel: `3109242168`
 - Email: `leajohnson@yahoo.com`
 
-# Birds
+# Bird
 
 ## Nestling General
 
@@ -180,8 +178,8 @@ In Southern California, coyotes only grow up to about 35 lbs and do not naturall
 
 You can participate in community science by reporting all coyote sightings and encounters at `https://ucanr.edu/sites/CoyoteCacher/`
 And finally, for any further questions please email `wildlife@pasadenahumane.org`.
-If there is a human emergency, call 911. 
-We thank you for your consideration and support.
+
+If there is a human emergency, call 911. We thank you for your consideration and support.
 
 ## Coyote Still Mobile
 
@@ -262,7 +260,7 @@ We have two reserved parking spots in the southeast section of the Goodwill park
 
 # Not in Our Service Area
 
-Hello, thank you for contacting the Pasadena Humane Wildlife Helpline. With few exceptions, we can only accept animals from inside our 11 service cities at this time. You can read more about it here: `https://pasadenahumane.org/services/animal-care-and-control/animal-control`
+Hello, thank you for contacting the Pasadena Humane Wildlife Helpline. We can only accept animals from inside our 11 service cities at this time. You can read more about it here: `https://pasadenahumane.org/services/animal-care-and-control/animal-control`
 
 We suggest finding another licensed rehabilitation center by clicking the following link: `https://wildlife.ca.gov/Conservation/Laboratories/Wildlife-Health/Rehab/Facilities`
 
