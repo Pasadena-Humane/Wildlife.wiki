@@ -52,7 +52,7 @@ Hello, thank you for contacting the Pasadena Humane Wildlife Helpline. It seems 
 5. Approximately how big is the animal?
 6. How long have you been observing it?
 
-We will respond to your message when we return. In most cases, it is best to refrain from intervention until a wildlife expert is available. Please see our website for information about baby animals and other wildlife concerns at https://pasadenahumane.org/services/wildlife/. For urgent help outside of our normal hours you may contact (626) 792-7151 x970.
+We will respond to your message when we return. In most cases, it is best to refrain from intervention until a wildlife expert is available. Please see our website for information about baby animals and other wildlife concerns at `https://pasadenahumane.org/services/wildlife/`. For urgent help outside of our normal hours you may contact `(626) 792-7151 x970`.
 
 # Animals in Crawl Spaces/Attics/Eviction
 
@@ -60,11 +60,11 @@ See [Humane Exclusion Service](#humane-exclusion-service).
 
 # Avian Influenza
 
-Due to the increase of Highly Pathogenic Avian Influenza (HPAI) cases, we are admitting waterfowl for euthanasia only. You can read more about HPAI here https://calepa.ca.gov/disaster/ainfluenza/
+Due to the increase of Highly Pathogenic Avian Influenza (HPAI) cases, we are admitting waterfowl for euthanasia only. You can read more about HPAI here `https://calepa.ca.gov/disaster/ainfluenza/`
 
 1. **Not Gravely Injured Waterfowls**
 
-   Our policy is to only intervene when absolutely necessary, especially with highly stress-prone species. There is also a highly pathogenic avian influenza throughout California, so we are even MORE careful about which birds we are admitting. It has been detected in mainly waterfowl and some scavenging species (like raptors and corvids). Since the condition of this animal is not severe enough to necessitate humane euthanasia, we recommend the animal be left alone. We would like to give it the opportunity to recover on its own. If its condition deteriorates further, please contact us again. You may also contact IBR (International Bird Rescue) at (310) 514-2573 to see if they have the capacity to intake it.
+   Our policy is to only intervene when absolutely necessary, especially with highly stress-prone species. There is also a highly pathogenic avian influenza throughout California, so we are even MORE careful about which birds we are admitting. It has been detected in mainly waterfowl and some scavenging species (like raptors and corvids). Since the condition of this animal is not severe enough to necessitate humane euthanasia, we recommend the animal be left alone. We would like to give it the opportunity to recover on its own. If its condition deteriorates further, please contact us again. You may also contact IBR (International Bird Rescue) at `(310) 514-2573` to see if they have the capacity to intake it.
 
 2. **Healthy Orphaned Waterfowl (not including Mallards)**
 
@@ -73,7 +73,7 @@ Due to the increase of Highly Pathogenic Avian Influenza (HPAI) cases, we are ad
 
 # Bear Info
 
-Thank you for reaching out about bears in your community. This flyer includes information and helpful tips: https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bear.pdf
+Thank you for reaching out about bears in your community. This flyer includes information and helpful tips: `https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bear.pdf`
 
 Bears are native wildlife and are free to roam as determined under the jurisdiction of the Department of Fish and Wildlife; Pasadena Humane is not authorized to trap or relocate them. They are also a valuable part of our ecosystem. We are not authorized to intervene with bears without the direction of Fish and Wildlife.
 
@@ -85,39 +85,39 @@ In Southern California, black bears do not naturally see humans (even children) 
 
 Small children and pets must be supervised at all times while outside, dogs kept close by and on 6 ft or shorter leashes, and cats be kept indoors or provided an enclosed, predator-proof catio for safety.
 
-You can email wildlife@pasadenahumane.org with any further questions. Thank you for your consideration and support.
+You can email `wildlife@pasadenahumane.org` with any further questions. Thank you for your consideration and support.
 
 # Bee Keepers
 
 Thank you for reaching out about bees in your community. Here is a list of local service providers. Please note that they will likely charge a fee for this service.
 
 **Dave Williams**
-- Tel: 6267918979
-- Cell: 6268081771
-- Email: baileystream@gmail.com
+- Tel: `6267918979`
+- Cell: `6268081771`
+- Email: `baileystream@gmail.com`
 
 **Noah's Farm (Hossein Saeedy)**
-- Tel: 6268934355
-- Email: zerangsaveh@yahoo.com
+- Tel: `6268934355`
+- Email: `zerangsaveh@yahoo.com`
 
 **Anthony & Valeriy Barkanov**
-- Tel: 6267754207
-- Cell: 7144698721
-- Email: vbarkanov@msn.com
+- Tel: `6267754207`
+- Cell: `7144698721`
+- Email: `vbarkanov@msn.com`
 
 **LeRoy Steese**
-- Tel:8182823208
-- Tel: 8182823209 
-- Email:Beekeepersteese@gmail.com
+- Tel:`8182823208`
+- Tel: `8182823209` 
+- Email:`Beekeepersteese@gmail.com`
 
 **Save My Bees (Byron Levy)**
-- Tel: 7078884644
-- Email: hello@savemybees.com
-- Web: http://www.savemybees.com
+- Tel: `7078884644`
+- Email: `hello@savemybees.com`
+- Web: `http://www.savemybees.com`
 
 **Lea and Leon Johnson**
-- Tel: 3109242168
-- Email: leajohnson@yahoo.com
+- Tel: `3109242168`
+- Email: `leajohnson@yahoo.com`
 
 # Birds
 
@@ -147,7 +147,7 @@ Thank you for the information. We will dispatch an Animal Control Officer for pi
 
 # Bobcat Info
 
-Thank you for reaching out about bobcats in your community. This flyer includes information and helpful tips: https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bobcat.pdf
+Thank you for reaching out about bobcats in your community. This flyer includes information and helpful tips: `https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bobcat.pdf`
 
 Bobcats are native wildlife and are free to roam as determined under the jurisdiction of the Department of Fish and Wildlife; Pasadena Humane is not authorized to trap or relocate them. They are also a valuable part of our ecosystem, keeping rodent populations down and providing free carrion removal, among other benefits. Bobcats are opportunistic carnivores and will eat whatever they can catch. Although they prefer rabbits and rodents, bobcats will also eat small reptiles, birds, feral cats, eggs, and occasionally deer and small livestock. Bobcats do most of their hunting at dawn, dusk, and through the night, but will come out whenever it is most convenient for them to find resources.
 
@@ -159,11 +159,11 @@ In Southern California, bobcats only grow on average to around 20 lbs and do not
 
 We recommend children and pets be supervised at all times while outside, dogs be kept close by and on 6 ft or shorter leashes, and cats be kept indoors or provided an enclosed catio for safety.
 
-You can email wildlife@pasadenahumane.org with any further questions. Thank you for your consideration and support.
+You can email `wildlife@pasadenahumane.org` with any further questions. Thank you for your consideration and support.
 
 # Coyote Info
 
-Thank you for reaching out about coyotes in your community. This flyer includes information and helpful tips: https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Coyote.pdf
+Thank you for reaching out about coyotes in your community. This flyer includes information and helpful tips: `https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Coyote.pdf`
 
 Coyotes are native wildlife and are free to roam as determined under the jurisdiction of the Department of Fish and Wildlife; they are a normal part of Pasadena's urban ecosystem. Pasadena Humane is not authorized to trap or relocate them. They are also a valuable part of our environment, keeping rodent populations down and providing free carrion removal, among other benefits. Removing coyotes from our local ecosystem is not feasible nor would it be ecological beneficial.
 
@@ -173,20 +173,20 @@ Consistently hazing coyotes whenever they are on our properties or near people c
 
 In Southern California, coyotes only grow up to about 35 lbs and do not naturally see humans (even children) as prey - their instinct is to fear humans. Children should be taught how to haze coyotes; children and pets must be supervised at all times while outside; dogs should always be kept close by and on 6ft or shorter leashes when outside; cats should be kept indoors or provided an enclosed catio for safety. Passive hazing devices like motion-sensing sprinklers and coyote rollers atop 6ft fences help deter coyotes and other wildlife when you are not home.
 
-Pasadenahumane.org/service/wildlife has many resources including a coyote flyer with helpful tips on how to haze coyotes and prevent them from becoming too comfortable around humans. In addition, you can watch our Coyote Safety webinar recording at any time.
+`Pasadenahumane.org/service/wildlife` has many resources including a coyote flyer with helpful tips on how to haze coyotes and prevent them from becoming too comfortable around humans. In addition, you can watch our Coyote Safety webinar recording at any time.
 
-You can participate in community science by reporting all coyote sightings and encounters at https://ucanr.edu/sites/CoyoteCacher/
-And finally, for any further questions please email wildlife@pasadenahumane.org.
+You can participate in community science by reporting all coyote sightings and encounters at `https://ucanr.edu/sites/CoyoteCacher/`
+And finally, for any further questions please email `wildlife@pasadenahumane.org`.
 If there is a human emergency, call 911. 
 We thank you for your consideration and support.
 
 ## Coyote Still Mobile
 
-Hi thanks for contacting Pasadena Humane Wildlife Helpline. CA Fish and Wildlife does not permit us to trap mobile wildlife, please call them directly to report concerns about this animal at (858) 467-4201. Capture is highly stressful and poses a risk to the animal and our staff. If the coyote’s condition deteriorates such that it is unable to get away, loses function of 2 or more limbs, and is unresponsive to hazing (approaching the animal with arms waving or spraying with water), please contact us again at this number or our dispatch line. The hours for this wildlife helpline are 9am-5pm. Our after-hours dispatch line is (626) 792-7151 x970.
+Hi thanks for contacting Pasadena Humane Wildlife Helpline. CA Fish and Wildlife does not permit us to trap mobile wildlife, please call them directly to report concerns about this animal at `(858) 467-4201`. Capture is highly stressful and poses a risk to the animal and our staff. If the coyote’s condition deteriorates such that it is unable to get away, loses function of 2 or more limbs, and is unresponsive to hazing (approaching the animal with arms waving or spraying with water), please contact us again at this number or our dispatch line. The hours for this wildlife helpline are 9am-5pm. Our after-hours dispatch line is `(626) 792-7151 x970`.
 
 ## Coyote With Mange
 
-Hi thanks for contacting Pasadena Humane Wildlife Helpline. We do not have the authority or resources to treat these animals in the field and we are not permitted to trap or capture animals that are still mobile per CA Dept of Fish and Wildlife. Please call CDFW directly to report concerns about this animal at (858) 467-4201. Capture is highly stressful and poses a risk to the animal and our staff. Additionally, mange is endemic to the coyote population and they can sometimes recover without intervention or targeted treatment. If the coyote's condition deteriorates to the point that they can no longer walk or stand, please call our dispatch at (626) 792-7151 x970. In the meantime, please avoid the animal as much as possible, do not feed it or supply any resources, and haze it if it begins to approach people. Let us know if you have any further questions.
+Hi thanks for contacting Pasadena Humane Wildlife Helpline. We do not have the authority or resources to treat these animals in the field and we are not permitted to trap or capture animals that are still mobile per CA Dept of Fish and Wildlife. Please call CDFW directly to report concerns about this animal at `(858) 467-4201`. Capture is highly stressful and poses a risk to the animal and our staff. Additionally, mange is endemic to the coyote population and they can sometimes recover without intervention or targeted treatment. If the coyote's condition deteriorates to the point that they can no longer walk or stand, please call our dispatch at `(626) 792-7151 x970`. In the meantime, please avoid the animal as much as possible, do not feed it or supply any resources, and haze it if it begins to approach people. Let us know if you have any further questions.
 
 # Dead or Deceased Pickup
 
@@ -196,11 +196,11 @@ Thank you for contacting Pasadena Humane Wildlife Helpline. We're sorry to hear 
 
 Hi thanks for contacting Pasadena Humane Wildlife Helpline. Unfortunately, we are unable to send an officer as the deer is still mobile. We are not permitted by CA Dept of Fish and Wildlife to trap, relocate, or rehab adult deer. Below is a link with some more information. Please contact us if its condition deteriorates and it is no longer mobile. Thank you for your care and compassion for wildlife. 
 
-https://www.nativeanimalrescue.org/found-an-animal/deer/
+`https://www.nativeanimalrescue.org/found-an-animal/deer/`
 
 # Donate
 
-Thank you for assisting wildlife in distress. Your ongoing support is vital to the wildlife in our community. As a non-profit organization, we rely on donations to care for the thousands of wild animals who need our care each year. Please consider giving today to help ensure we can continue this critical program: http://pasadenahumane.org/supportwildlife.
+Thank you for assisting wildlife in distress. Your ongoing support is vital to the wildlife in our community. As a non-profit organization, we rely on donations to care for the thousands of wild animals who need our care each year. Please consider giving today to help ensure we can continue this critical program: `http://pasadenahumane.org/supportwildlife`.
 
 # First Response - Distressed Animal
 
@@ -217,15 +217,15 @@ Thank you for your help with this and we will assist you as soon as we are able.
 
 # Humane Exclusion Service
 
-Hello, thank you for reaching out. The Pasadena Humane Wildlife Team is now offering a humane wildlife exclusion service where we help community members with wildlife conflict issues as an alternative to conventional pest control companies which often trap and euthanize wildlife. It's important for you to know that we do not trap and relocate wildlife, but can assist with deterring and humanely evicting wildlife from property. We provide a detailed consultation after an initial inspection of the property, allowing us to give precise and accurate advice that is specific to your needs. All situations are different, and we want to find the best solution for you. The initial inspection cost for a site visit in our service area is $145. You can find a detailed breakdown of services on our website https://pasadenahumane.org/services/wildlife/humane-wildlife-exclusion/
+Hello, thank you for reaching out. The Pasadena Humane Wildlife Team is now offering a humane wildlife exclusion service where we help community members with wildlife conflict issues as an alternative to conventional pest control companies which often trap and euthanize wildlife. It's important for you to know that we do not trap and relocate wildlife, but can assist with deterring and humanely evicting wildlife from property. We provide a detailed consultation after an initial inspection of the property, allowing us to give precise and accurate advice that is specific to your needs. All situations are different, and we want to find the best solution for you. The initial inspection cost for a site visit in our service area is $145. You can find a detailed breakdown of services on our website `https://pasadenahumane.org/services/wildlife/humane-wildlife-exclusion/`
 
-If you are looking for advice on how to handle an exclusion yourself, please refer to https://awces.com/self-help where you can find great information on DIY solutions. We do not, unfortunately, have the extra time and resources to spend on the phone giving DIY advice. 
+If you are looking for advice on how to handle an exclusion yourself, please refer to `https://awces.com/self-help` where you can find great information on DIY solutions. We do not, unfortunately, have the extra time and resources to spend on the phone giving DIY advice. 
 
 Please let us know if you have additional questions or are interested in scheduling an initial site inspection.
 
 # Humane Pest Control - Rats
 
-For the cost of an initial inspection, The Pasadena Humane Wildlife Team can consult on rats and rodent exclusion, but we do not have the capacity to do the full structure seal and exclusion installation. We recommend Humane Pest Control Inc for these services: https://humanepestpro.com or call 844-PEST-PRO. 
+For the cost of an initial inspection, The Pasadena Humane Wildlife Team can consult on rats and rodent exclusion, but we do not have the capacity to do the full structure seal and exclusion installation. We recommend Humane Pest Control Inc for these services: `https://humanepestpro.com` or call 844-PEST-PRO. 
 
 Thank you for addressing your conflicts with compassion!
 
@@ -239,7 +239,7 @@ The California Code of Regulations, Title 14, Section 679, states that the publi
 
 It is in the best interest of the animal that it is surrendered to us or another licensed wildlife rehabilitation facility as soon as possible. We hold specific permits issued by Fish and Wildlife which allows us to legally keep wildlife in captivity. These permits are in place because wildlife undergoes extreme stress when captive. Wild animals require species-specific care and can often die from what is called 'capture myopathy' in the hands of well-meaning rescuers. Please let us know if you are able to bring the animal to us or we can send an animal control officer to pick up. If you would like to find another rehabber, below is a list of permit-holding centers, but please understand that no humane wildlife facility will keep an animal alive that is suffering.
 
-https://wildlife.ca.gov/Conservation/Laboratories/Wildlife-Health/Rehab/Facilities
+`https://wildlife.ca.gov/Conservation/Laboratories/Wildlife-Health/Rehab/Facilities`
 
 # Illegal to Relocate
 
@@ -259,11 +259,11 @@ We have two reserved parking spots in the southeast section of the Goodwill park
 
 # Not in Our Service Area
 
-Hello, thank you for contacting the Pasadena Humane Wildlife Helpline. With few exceptions, we can only accept animals from inside our 11 service cities at this time. You can read more about it here: https://pasadenahumane.org/services/animal-care-and-control/animal-control
+Hello, thank you for contacting the Pasadena Humane Wildlife Helpline. With few exceptions, we can only accept animals from inside our 11 service cities at this time. You can read more about it here: `https://pasadenahumane.org/services/animal-care-and-control/animal-control`
 
-We suggest finding another licensed rehabilitation center by clicking the following link: https://wildlife.ca.gov/Conservation/Laboratories/Wildlife-Health/Rehab/Facilities
+We suggest finding another licensed rehabilitation center by clicking the following link: `https://wildlife.ca.gov/Conservation/Laboratories/Wildlife-Health/Rehab/Facilities`
 
-Below is also a list of animal shelters in Los Angeles County where you can find the appropriate contact for animal control services: https://acwm.lacounty.gov/animal-control-shelter-services/
+Below is also a list of animal shelters in Los Angeles County where you can find the appropriate contact for animal control services: `https://acwm.lacounty.gov/animal-control-shelter-services/`
 
 You may also try contacting your local exotic veterinary clinic.
 
@@ -281,11 +281,11 @@ Great news! This opossum is old enough to be on its own. This is the age that th
 
 # Peafowl Deterrents
 
-Thank you for reaching about peafowls in your community. This flyer includes information and helpful tips: https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Peafowl.pdf
+Thank you for reaching about peafowls in your community. This flyer includes information and helpful tips: `https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Peafowl.pdf`
 
 - Peafowls do not like water: Water is one of the best-known deterrents for peafowl. The intermittent use of sprinklers or a hose with a jet nozzle will act as a negative reinforcement for the birds. Also, consider a motion sensor activated water spray, such as the Scarecrow, which is battery operated and covers an area of about 35 feet and can be connected to your garden hose. It's available online or at garden stores.
 
-- Avoid planting young tender seedlings in areas you do not want peafowl to visit or cover the plants until they're well established. There are also a variety of plants peafowl do NOT eat/like and can help with deterrence. You can read more about it here: https://www.rpvca.gov/510/Dealing-with-Peafowl#:~:text=Cat%20repellent%20and%20mothballs%20around,around%20the%20property%20and%20neighborhood
+- Avoid planting young tender seedlings in areas you do not want peafowl to visit or cover the plants until they're well established. There are also a variety of plants peafowl do NOT eat/like and can help with deterrence. You can read more about it here: `https://www.rpvca.gov/510/Dealing-with-Peafowl#:~:text=Cat%20repellent%20and%20mothballs%20around,around%20the%20property%20and%20neighborhood`
 
 - Peafowls will avoid certain repellents: Cat repellent around planting beds, porches, and along walkways may be an effective means of repelling peafowl. Caution should be used so as not to allow young children or animals to ingest the repellents.
 
@@ -310,11 +310,11 @@ Place the baby in a shaded area near where it was found and place a light laundr
 
 For helpline personnel: Review the following links to help identify the species of snake for the RP. Gopher snakes are often mistaken for rattlesnakes although they are almost harmless and very beneficial pest control. Dangerous venomous snakes have a large, wide head with cat-eye pupils in their eyes, and large scales on their body.
 
-https://californiaherps.com/identification/snakesid/common.html
+`https://californiaherps.com/identification/snakesid/common.html`
 
-https://californiaherps.com/snakes/snakespics.html
+`https://californiaherps.com/snakes/snakespics.html`
 
-http://www.losangelessnakes.com
+`http://www.losangelessnakes.com`
 
 # Squirrel
 
@@ -324,7 +324,7 @@ Please place the baby in a shoebox or similar container and place the box back a
 
 ## If found in the PM and it looks healthy
 
-We would like to give the parents the chance to come back for their baby. Since there are a few hours of daylight left, please place the baby in a shoebox or similar container and place the box back as close to where the baby was found as reasonable. You can place a makeshift heating pad (warm rice-filled sock) in the box if you'd like, ensure it it not too hot by holding to your skin for 5-10 seconds. Using a bluetooth or phone speaker, play baby fox squirrel calls which can be found on youtube. Place the speaker near the baby for a few hours and do not disturb it. Many times the parent will return for the baby and carry it back to the nest. If the baby is still there when it is dark outside, you may bring the baby inside and place it in an enclosed box in a warm, quiet area away from pets and people. Refrain from interacting or handling it unless absolutely necessary. Place the baby outside again tomorrow morning shortly after sunrise to try again. Please contact us after 9am if the baby is still there. Please do not attempt to feed or water the squirrel. If its condition declines after hours please call dispatch at 626-792-7151 x970.
+We would like to give the parents the chance to come back for their baby. Since there are a few hours of daylight left, please place the baby in a shoebox or similar container and place the box back as close to where the baby was found as reasonable. You can place a makeshift heating pad (warm rice-filled sock) in the box if you'd like, ensure it it not too hot by holding to your skin for 5-10 seconds. Using a bluetooth or phone speaker, play baby fox squirrel calls which can be found on youtube. Place the speaker near the baby for a few hours and do not disturb it. Many times the parent will return for the baby and carry it back to the nest. If the baby is still there when it is dark outside, you may bring the baby inside and place it in an enclosed box in a warm, quiet area away from pets and people. Refrain from interacting or handling it unless absolutely necessary. Place the baby outside again tomorrow morning shortly after sunrise to try again. Please contact us after 9am if the baby is still there. Please do not attempt to feed or water the squirrel. If its condition declines after hours please call dispatch at `626-792-7151 x970`.
 
 *Shoe box/container examples:*
 
@@ -348,7 +348,7 @@ We would like to give the parents the chance to come back for their baby. Since 
 
 # Update on Animal
 
-Hello, for updates please email wildlife@pasadenahumane.org. Please include your name, phone number, address the animal was found, and animal ID number. 
+Hello, for updates please email `wildlife@pasadenahumane.org`. Please include your name, phone number, address the animal was found, and animal ID number. 
 
 Your ID # is 
 
@@ -356,4 +356,4 @@ Please allow at least 7 days for a response as our staff primarily attends to th
 
 # Will You Treat the Animal or Just Kill It? Euthanasia questions
 
-Wild animals need to be examined and cared for by trained wildlife medical experts, such as our team, who have been licensed and permitted by State and Federal agencies. Our policy is to always put the animal's welfare above all else. All wildlife that comes to our facility receives a full medical exam by our team of Certified Wildlife Rehabilitators. With the help of our trained wildlife veterinarians, our team will provide the most appropriate medical treatment depending on the prognosis of the animal. Humane, compassionate euthanasia is just one of many treatments we are licensed and trained to provide to our patients, but we will not know what is most appropriate until we are able to do a full examination. Thank you for trying to help an animal in distress! For updates you can email wildlife@pasadenahumane.org
+Wild animals need to be examined and cared for by trained wildlife medical experts, such as our team, who have been licensed and permitted by State and Federal agencies. Our policy is to always put the animal's welfare above all else. All wildlife that comes to our facility receives a full medical exam by our team of Certified Wildlife Rehabilitators. With the help of our trained wildlife veterinarians, our team will provide the most appropriate medical treatment depending on the prognosis of the animal. Humane, compassionate euthanasia is just one of many treatments we are licensed and trained to provide to our patients, but we will not know what is most appropriate until we are able to do a full examination. Thank you for trying to help an animal in distress! For updates you can email `wildlife@pasadenahumane.org`
