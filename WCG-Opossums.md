@@ -56,7 +56,7 @@ Opossums are shy, non-aggressive creatures who have the misfortune of scaring pe
 
 **ADVICE:** No need to do anything. Opossums are nomadic and will leave on their own very soon. They are gentle and non-aggressive animals who will not attack anyone. If the caller won't tolerate them, the caller can seal off the deck or shed using an L-shape barrier design, but it is critical not to entrap animals or separate parents from babies who will starve without them (note that there may be other wildlife using the deck or shed). We recommend sealing off the deck with mesh while leaving one exit hole and putting a one-way door (or animal excluder, available from Tomahawk Live Trap Co.) over that hole so the opossum can leave but not return. Leave the door in place for at least three days. 
 
-NOTE: Tell the caller never to use mothballs or ammonia to harass wildlife. The chemicals are harmful to both humans and animals.
+**NOTE:** Tell the caller never to use mothballs or ammonia to harass wildlife. The chemicals are harmful to both humans and animals.
 
 # Opossum in Window Well
 
