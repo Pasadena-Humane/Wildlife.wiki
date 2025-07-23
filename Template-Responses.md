@@ -19,6 +19,9 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 - [Dead or Deceased Pickup](#dead-or-deceased-pickup)
 - [Deer Still Mobile](#deer-still-mobile)
 - [Donate](#donate)
+- [Ducks (Mallards)](#ducks-mallards)
+  - [Ducks in Yards and Pools](#ducks-in-yards-and-pools)
+  - [Legal Protections](#legal-protections)
 - [First Response - Distressed Animal](#first-response---distressed-animal)
 - [Humane Exclusion Service](#humane-exclusion-service)
 - [Humane Pest Control - Rats](#humane-pest-control---rats)
@@ -202,6 +205,65 @@ Hi thanks for contacting Pasadena Humane Wildlife Helpline. Unfortunately, we ar
 # Donate
 
 Thank you for assisting wildlife in distress. Your ongoing support is vital to the wildlife in our community. As a non-profit organization, we rely on donations to care for the thousands of wild animals who need our care each year. Please consider giving today to help ensure we can continue this critical program: `http://pasadenahumane.org/supportwildlife`.
+
+# Ducks (Mallards)
+
+## Ducks in Yards and Pools
+
+Your yard or pool might be an inviting place for ducks to rest or build a nest. Water features, vegetation, and quiet spaces can make it an ideal spot for them to raise a brood. Below are tips for how to respond when ducks have made your yard or pool their temporary home.
+
+**If You Have Nesting Ducks in Your Yard:**
+
+- Enjoy watching the wildlife and observe their behavior from a distance.
+- Keep pets and children away from the nest.
+- Avoid disturbing the ducks during the nesting period.
+
+**If You Want to Discourage Nesting or Swimming in Pools:**
+
+- Do **not** destroy any nest that contains eggs. This is illegal without a federal permit.
+- Do **not** leave food out or feed ducks - this encourages them to stay.
+- Watch for signs of nest-searching (pairs of ducks or a female quacking and exploring during early evenings): if seen, gently scare them off before they start nesting.
+- Let your dog patrol the yard before a nest is built (never allow dogs to chase ducklings or disturb an active nest).
+- If you find an inactive (empty) nest, you may remove it, but be prepared to do so multiple times as ducks may try again.
+- Cover your pool when not in use.
+- Place brightly colored inflatable pool toys in the water-ducks tend to avoid pools with unfamiliar objects.
+- Trim overgrown grass and low shrubs where ducks might nest.
+
+**If You Discover a Duck Nest:**
+
+- If you’re okay with the ducks nesting, observe from a distance and allow nature to take its course.
+- If you do not want ducks nesting, remove the nest before it contains eggs.
+- Once eggs are laid, the nest is legally protected and may not be disturbed.
+
+**If There Are Ducks in Your Pool:**
+
+- Ducklings can’t fly or step out of pools with tall ledges and may drown if they can’t get out.
+- Place a non-slippery ramp, towel, or soft board in the pool to help ducklings climb out safely.
+- If Ducks Are Trapped in an Enclosed Yard:
+- Open a gate or path so the ducks can leave on their own.
+- Gently guide them toward the exit, but do not scare the mother away from her ducklings.
+- If you cannot safely guide the ducks out, contact a licensed wildlife rehabilitator for help.
+
+**Nests with Eggs or Ducklings Are Protected:**
+
+- Once eggs are laid, the nest is active and federally protected.
+- Ducklings usually hatch after about 25 days. Within 24 hours of hatching, the mother will lead them to water.
+- During this time, keep pets and children away from the duck family.
+
+## Legal Protections
+
+Ducks/Mallards are protected under the Migratory Bird Treaty Act of 1918.
+
+It is illegal to:
+
+- Take, possess, relocate, sell, or purchase Mallards or any of their parts (feathers, eggs, nests, etc.) without a permit.
+- Disturb or destroy active nests (those with eggs or chicks) without a permit from the U.S. Fish and Wildlife Service.
+- The U.S. Fish and Wildlife Service does not issue permits to remove Mallards, their eggs, or active nests from pools or enclosed yards.
+
+If You See Injured or Distressed Ducks:
+
+- If a duck appears injured (limping, unable to fly, bleeding, or stuck), or if ducklings are orphaned or abandoned, please let us know.
+- Do not attempt to capture or care for injured ducks yourself unless instructed to do so - it’s easy to accidentally cause more harm.
 
 # First Response - Distressed Animal
 
