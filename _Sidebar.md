@@ -39,6 +39,7 @@
   <br>[[Black bears | WCG-Black-bears]]</br>
   <br>[[Canada geese | WCG-Canada-Geese]]</br>
   <br>[[Coyotes | WCG-Coyotes]]</br>
+  <br>[[Ducks | FWS-Ducks]]</br>
   <br>[[Foxes | WCG-Foxes]]</br>
   <br>[[Groundhogs/Woodchucks | WCG-Groundhogs-Woodchucks]]</br>
   <br>[[Mountain Lions/Cougars | WCG-Mountain-Lions-Cougars]]</br>
