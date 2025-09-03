@@ -36,7 +36,7 @@ The Wiki is hosted on GitHub. If you are new to it, here are some tips on [navig
 
 # Flyers
 
-:bear: [Bear](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bear.pdf) [Spanish](https://pasadenahumane.org/wp-content/uploads/2025/08/24_11_WildlifeFlyers_Bear_SPA.pdf), [Bear-Armenian](https://pasadenahumane.org/wp-content/uploads/2025/08/24_12_6_WildlifeFlyers_Bear_ARM.pdf), [Bear-Traditional Chinese](https://pasadenahumane.org/wp-content/uploads/2025/08/24_11_WildlifeFlyers_Bear_TCH.pdf)
+:bear: [Bear](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bear.pdf),[Spanish](https://pasadenahumane.org/wp-content/uploads/2025/08/24_11_WildlifeFlyers_Bear_SPA.pdf), [Bear-Armenian](https://pasadenahumane.org/wp-content/uploads/2025/08/24_12_6_WildlifeFlyers_Bear_ARM.pdf), [Bear-Traditional Chinese](https://pasadenahumane.org/wp-content/uploads/2025/08/24_11_WildlifeFlyers_Bear_TCH.pdf)
 
 :cat: [Bobcat-English](https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bobcat.pdf), [Bobcat-Spanish](https://pasadenahumane.org/wp-content/uploads/2025/08/24_11_WildlifeFlyers_Bobcat_SP.pdf), [Bobcat-Armenian](https://pasadenahumane.org/wp-content/uploads/2025/08/24_11_WildlifeFlyers_Bobcat_ARM.pdf), [Bobcat-Traditional Chinese](https://pasadenahumane.org/wp-content/uploads/2025/08/24_11_WildlifeFlyers_Bobcat_TCH.pdf)
 
