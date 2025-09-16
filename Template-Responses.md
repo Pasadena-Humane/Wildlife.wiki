@@ -36,7 +36,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 - [Peafowl Deterrents](#peafowl-deterrents)
 - [Raccoon](#raccoon)
   - [Baby (if uninjured)](#baby-if-uninjured)
-- [Rabbit RHDV] (#rabbit-rhdv)
+- [Rabbit RHDV](#rabbit-rhdv)
 - [Skunk](#skunk)
   - [Baby (if uninjured)](#baby-if-uninjured-1)
 - [Snake ID](#snake-id)
