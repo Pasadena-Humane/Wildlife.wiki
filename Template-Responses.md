@@ -22,6 +22,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 - [Ducks (Mallards)](#ducks-mallards)
   - [Ducks in Yards and Pools](#ducks-in-yards-and-pools)
   - [Legal Protections](#legal-protections)
+- [ETA](#ETA)
 - [First Response - Distressed Animal](#first-response---distressed-animal)
 - [Humane Exclusion Service](#humane-exclusion-service)
 - [Humane Pest Control - Rats](#humane-pest-control---rats)
@@ -264,6 +265,10 @@ If You See Injured or Distressed Ducks:
 
 - If a duck appears injured (limping, unable to fly, bleeding, or stuck), or if ducklings are orphaned or abandoned, please let us know.
 - Do not attempt to capture or care for injured ducks yourself unless instructed to do so - it’s easy to accidentally cause more harm.
+
+# ETA
+
+Unfortunately, we are unable to give an ETA since it depends on officer location and call volume, but your request is in. If you need to leave, you may safely place the animal in a box on your porch (or another accessible spot) for pickup. If you can’t confine it, let us know when you’ll be back so we can send an officer then.
 
 # First Response - Distressed Animal
 
