@@ -36,6 +36,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 - [Peafowl Deterrents](#peafowl-deterrents)
 - [Raccoon](#raccoon)
   - [Baby (if uninjured)](#baby-if-uninjured)
+- [Rabbit RHDV] (#rabbit-rhdv)
 - [Skunk](#skunk)
   - [Baby (if uninjured)](#baby-if-uninjured-1)
 - [Snake ID](#snake-id)
@@ -367,6 +368,10 @@ Thank you for reaching about peafowls in your community. This flyer includes inf
 ## Baby (if uninjured)
 
 Place the baby in a shaded area near where it was found and place a laundry basket over the baby raccoon. This prevents other animals from taking it and keeps the baby out of danger. Play some baby raccoon calls on a speaker and wait a few hours. Raccoons are nocturnal, so they are more active at night. Leave the baby out overnight to see if the mom will come back for it. The mom is able to lift the basket over to retrieve the baby. Please let us know if the baby's attitude changes. If the baby is still there tomorrow morning, please contact us after 9am.
+
+# Rabbit RHDV
+
+Due to Rabbit Hemorrhagic Disease Virus (RHDV), we’re unable to rehab wild rabbits at our center. Since our campus also houses domestic rabbits available for adoption in the shelter, the risk of spreading this highly contagious and often fatal virus is too great. Thank you for understanding. You can read more about it here `https://www.cdfa.ca.gov/AHFSS/Animal_Health/RHD.html`
 
 # Skunk
 
