@@ -34,7 +34,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 - [Opossum](#opossum)
   - [Dollar bill size and larger (if uninjured)](#dollar-bill-size-and-larger-if-uninjured)
 - [Peafowl Deterrents](#peafowl-deterrents)
-- [Predation Event]
+- [Predation Event] (#predation-event)
 - [Raccoon](#raccoon)
   - [Baby (if uninjured)](#baby-if-uninjured)
 - [Rabbit RHDV](#rabbit-rhdv)
