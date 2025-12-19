@@ -34,6 +34,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 - [Opossum](#opossum)
   - [Dollar bill size and larger (if uninjured)](#dollar-bill-size-and-larger-if-uninjured)
 - [Peafowl Deterrents](#peafowl-deterrents)
+- [Predation Event]
 - [Raccoon](#raccoon)
   - [Baby (if uninjured)](#baby-if-uninjured)
 - [Rabbit RHDV](#rabbit-rhdv)
@@ -362,6 +363,10 @@ Thank you for reaching about peafowls in your community. This flyer includes inf
 
 - Peafowls like to eat seeds, bugs, and worms: Avoid open compost and manure sacks. If you wish to compost, use a covered compost bin and keep the composting area clean.•Peafowl like to eat wild birdseed, bread, and pet food. These are delectable treats to peafowl. Once they're hooked, it's difficult to wean them. It's a good idea to remove any leftover pet food immediately or feed pets indoors.
 - Peafowls prefer to roost in safe areas, such as overhanging trees: Hire a certified Arborist to trim or thin overhanging trees in the fall and winter to avoid roosting.
+
+# Predation Event
+
+We understand it can be to witness a predation event, but these interactions are a natural part of a healthy ecosystem. For the safety and welfare of all animals involved, we do not intervene in native wildlife predation and allow these situations to unfold without human interference. If the predator has left the area with no sign of return after 30 mins, please reach out again and we can reassess. 
 
 # Raccoon
 
