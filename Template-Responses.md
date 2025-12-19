@@ -366,7 +366,7 @@ Thank you for reaching about peafowls in your community. This flyer includes inf
 
 # Predation Event
 
-We understand it can be upsetting to witness a predation event, but these interactions are a natural part of a healthy ecosystem. For the safety and welfare of all animals involved, we do not intervene in native wildlife predation and allow these situations to unfold without human interference. If the predator has left the area with no sign of return after 30 mins, please reach out again and we can reassess. 
+We understand it can be upsetting to witness a predation event, but these interactions are a natural part of a healthy ecosystem. For this reason, we do not intervene in native wildlife predation and allow these situations to unfold without human interference. If the predator has left the area with no sign of return after 30 mins, please reach out again and we can reassess. 
 
 # Raccoon
 
