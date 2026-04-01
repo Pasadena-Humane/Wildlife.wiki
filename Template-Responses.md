@@ -49,7 +49,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 
 # After Hours
 
-Hello, thank you for contacting the Pasadena Humane Wildlife Helpline. It seems you have messaged us outside of our hours. We are open from 9am to 5pm daily. Please help us determine what is best for the animal by texting us a clear photo and giving as much information as possible:
+Hello, thank you for contacting the Pasadena Humane Wildlife Helpline. It seems you have messaged us outside of our hours. We are open from 9:30am to 5:30pm daily. Please help us determine what is best for the animal by texting us a clear photo and giving as much information as possible:
 
 1. What is your first and last name?
 2. What is the address where the animal was found (or closest cross-streets)?
@@ -432,6 +432,6 @@ Your ID # is
 
 Please allow at least 7 days for a response as our staff primarily attends to the direct care of incoming patients.
 
-# Will You Treat the Animal or Just Kill It? Euthanasia questions
+# Will You Treat the Animal or Just Kill It?
 
 Wild animals need to be examined and cared for by trained wildlife medical experts, such as our team, who have been licensed and permitted by State and Federal agencies. Our policy is to always put the animal's welfare above all else. All wildlife that comes to our facility receives a full medical exam by our team of Certified Wildlife Rehabilitators. With the help of our trained wildlife veterinarians, our team will provide the most appropriate medical treatment depending on the prognosis of the animal. Humane, compassionate euthanasia is just one of many treatments we are licensed and trained to provide to our patients, but we will not know what is most appropriate until we are able to do a full examination. Thank you for trying to help an animal in distress! For updates you can email `wildlife@pasadenahumane.org`
