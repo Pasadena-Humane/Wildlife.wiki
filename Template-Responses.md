@@ -189,11 +189,11 @@ If there is a human emergency, call 911. We thank you for your consideration and
 
 ## Coyote Still Mobile
 
-Hi thanks for contacting Pasadena Humane Wildlife Helpline. CA Fish and Wildlife does not permit us to trap mobile wildlife, please call them directly to report concerns about this animal at `(858) 467-4201`. Capture is highly stressful and poses a risk to the animal and our staff. If the coyote’s condition deteriorates such that it is unable to get away, loses function of 2 or more limbs, and is unresponsive to hazing (approaching the animal with arms waving or spraying with water), please contact us again at this number or our dispatch line. The hours for this wildlife helpline are 9:30am-5:30pm. Our after-hours dispatch line is `(626) 792-7151 x970`.
+Hi thanks for contacting Pasadena Humane Wildlife Helpline. CA Fish and Wildlife does not permit us to trap mobile wildlife, you may call them directly to report concerns about this animal at `(858) 467-4201` but it is unlikely they will intervene. Capture is highly stressful and poses a risk to the animal and our staff. If the coyote’s condition deteriorates such that it is unable to get away, loses function of 2 or more limbs, and is unresponsive to hazing (approaching the animal with arms waving or spraying with water), please contact us again at this number or our dispatch line. The hours for this wildlife helpline are 9:30am-5:30pm. Our after-hours dispatch line is `(626) 792-7151 x970`.
 
 ## Coyote With Mange
 
-Hi thanks for contacting Pasadena Humane Wildlife Helpline. We do not have the authority or resources to treat these animals in the field and we are not permitted to trap or capture animals that are still mobile per CA Dept of Fish and Wildlife. Please call CDFW directly to report concerns about this animal at `(858) 467-4201`. Capture is highly stressful and poses a risk to the animal and our staff. Additionally, mange is endemic to the coyote population and they can sometimes recover without intervention or targeted treatment. If the coyote's condition deteriorates to the point that they can no longer walk or stand, please call our dispatch at `(626) 792-7151 x970`. In the meantime, please avoid the animal as much as possible, do not feed it or supply any resources, and haze it if it begins to approach people. Let us know if you have any further questions.
+Hi thanks for contacting Pasadena Humane Wildlife Helpline. We do not have the authority or resources to treat these animals in the field and we are not permitted to trap or capture animals that are still mobile per CA Dept of Fish and Wildlife. If you would like to call CDFW directly to report concerns about this animal you can reach the regional office at `(858) 467-4201` but it is unlikely they will intervene. Capture is highly stressful and poses a risk to the animal and our staff. Additionally, mange is endemic to the coyote population and they can sometimes recover without intervention or targeted treatment. If the coyote's condition deteriorates to the point that they can no longer walk or stand, please call our dispatch at `(626) 792-7151 x970`. In the meantime, please avoid the animal as much as possible, do not feed it or supply any resources, and haze it if it begins to approach people. Let us know if you have any further questions.
 
 # Dead or Deceased Pickup
 
@@ -317,7 +317,7 @@ It is illegal to relocate wildlife in the state of California per Section 465.5 
 
 # Meet in Goodwill Parking
 
-Thank you very much for your willingness to transport this animal! Since you will be in close quarters with a wild animal, please keep this in mind: in order to minimize any additional stress please refrain from playing loud music, talking should be kept to a whisper, keep the animal in an enclosed, covered container and refrain from peeking at it. If possible, please place the animal in a secure location such as the passenger side floor in the vehicle to prevent constant/sudden movements during the car ride. Do not smoke or bring along pets while transporting the animal. 
+Since you will be in close quarters with a wild animal, please keep this in mind: in order to minimize any additional stress please refrain from playing loud music, talking should be kept to a whisper, keep the animal in an enclosed, covered container and refrain from peeking at it. If possible, please place the animal in a secure location such as the passenger side floor in the vehicle to prevent constant/sudden movements during the car ride. Do not smoke or bring along pets while transporting the animal. 
 
 Please head to the Goodwill parking lot just behind Pasadena Humane: 340 S Fair Oaks, Pasadena, CA 91105
 
@@ -329,7 +329,7 @@ We have two reserved parking spots in the southeast section of the Goodwill park
 
 # Not in Our Service Area
 
-Hello, thank you for contacting the Pasadena Humane Wildlife Helpline. We can only accept animals from inside our 11 service cities at this time. You can read more about it here: `https://pasadenahumane.org/services/animal-care-and-control/animal-control`
+We can only accept animals from inside our 11 service cities at this time. You can read more about it here: `https://pasadenahumane.org/services/animal-care-and-control/animal-control`
 
 We suggest finding another licensed rehabilitation center by clicking the following link: `https://wildlife.ca.gov/Conservation/Laboratories/Wildlife-Health/Rehab/Facilities`
 
