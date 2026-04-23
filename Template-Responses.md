@@ -197,7 +197,7 @@ Hi thanks for contacting Pasadena Humane Wildlife Helpline. We do not have the a
 
 # Dead or Deceased Pickup
 
-Thank you for contacting Pasadena Humane Wildlife Helpline. We're sorry to hear about that. You can dispose of the body yourself in a trash bag, bury it, place in compost, or we can send an officer to pick up if you are in our service area.
+Thank you for contacting Pasadena Humane Wildlife Helpline. You can dispose of the body yourself in a trash bag, bury it, place in compost, or if you would like to have someone from our organization pick up, please call 626-792-7151 ext. 265 to be connected to our DOA Pickup Request line, where you can leave the information for deceased animal pickup in a voicemail. 
 
 # Deer Still Mobile
 
