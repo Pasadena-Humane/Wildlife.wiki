@@ -274,16 +274,17 @@ Unfortunately, we are unable to give an ETA since it depends on officer location
 
 # First Response - Distressed Animal
 
-Hello, thank you for contacting the Pasadena Humane Wildlife Helpline. This is not an emergency service and our team is working hard attending to animals currently in care. We will respond as soon as we are able. If you are contacting about injured or sick wildlife, and haven't done so already, please help us determine what is best for the animal by texting us a clear photo and/or video and giving as much information as possible including the following:
+Hello, thank you for reaching out to the Pasadena Humane Wildlife Helpline. Our team is currently working hard assisting other callers and attending to animals in care. We will get back to you as soon as possible.
+If you are contacting us about an injured or sick wild animal, please help us determine what is best for the animal by texting the following while you wait:
 
-1. What is your first and last name?
-2. What is the address where the animal was found (or closest cross-streets)?
-3. Do you see any obvious bleeding or other injuries (please include photos and videos that show this)?
-4. Is the animal moving? Describe its movements.
+1. Your first and last name
+2. The address where the animal was found (or closest cross-streets)
+3. Any visible injuries, bleeding, or abnormalities (photos and video are very helpful)
+4. Is the animal moving? Describe how.
 5. Approximately how big is the animal?
 6. How long have you been observing it?
 
-Thank you for your help with this and we will assist you as soon as we are able.
+Thank you for your help. We will be in touch as soon as possible.
 
 # Humane Exclusion Service
 
