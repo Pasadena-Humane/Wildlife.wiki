@@ -306,9 +306,9 @@ Hi we received your voicemail about _____. Thank you so much for reaching out, w
 
 # Illegal for Public to Rehab
 
-The California Code of Regulations, Title 14, Section 679, states that the public has 48 hours to contact the Department of Fish and Game or a licensed rehabilitator to place an injured or orphaned wild animal.
+California Code of Regulations, Title 14, Section 679 gives the public 48 hours to contact the Department of Fish and Wildlife or a licensed rehabilitator to place an injured or orphaned wild animal. Keeping wild animals beyond that window is not legal, nor is it in the best interest of the animal. Licensed wildlife rehabilitators hold specific permits from Fish and Wildlife that allow them to care for wildlife in captivity. Those permits exist because captivity is extremely stressful for wild animals, and they need species-specific care. Even with the best intentions, well-meaning rescuers can unintentionally cause a wild animal to die from something called capture myopathy, a stress response to human handling.
 
-It is in the best interest of the animal that it is surrendered to us or another licensed wildlife rehabilitation facility as soon as possible. We hold specific permits issued by Fish and Wildlife which allows us to legally keep wildlife in captivity. These permits are in place because wildlife undergoes extreme stress when captive. Wild animals require species-specific care and can often die from what is called 'capture myopathy' in the hands of well-meaning rescuers. Please let us know if you are able to bring the animal to us or we can send an animal control officer to pick up. If you would like to find another rehabber, below is a list of permit-holding centers, but please understand that no humane wildlife facility will keep an animal alive that is suffering.
+Please locate and contact a licensed wildlife rehabilitator as soon as possible. Below is a list of permit-holding centers in your area. Please understand that no licensed wildlife facility will allow an animal to continue suffering.
 
 `https://wildlife.ca.gov/Conservation/Laboratories/Wildlife-Health/Rehab/Facilities`
 
