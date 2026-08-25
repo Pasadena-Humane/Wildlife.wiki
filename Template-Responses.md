@@ -275,14 +275,8 @@ Unfortunately, we are unable to give an ETA since it depends on officer location
 # First Response - Distressed Animal
 
 Hello, thank you for reaching out to the Pasadena Humane Wildlife Helpline. Our team is currently working hard assisting other callers and attending to animals in care. We will get back to you as soon as possible.
-If you are contacting us about an injured or sick wild animal, please help us determine what is best for the animal by texting the following while you wait:
 
-1. Your first and last name
-2. The address where the animal was found (or closest cross-streets)
-3. Any visible injuries, bleeding, or abnormalities (photos and video are very helpful)
-4. Is the animal moving? Describe how.
-5. Approximately how big is the animal?
-6. How long have you been observing it?
+If you are contacting us about an injured or sick wild animal, please fill out our animal report form so we can determine the best next steps: 'https://wrmd.org/embed/public-animal-report-form/GVJ8x8qoqWPeuIWdqqCMSqwTLPE8am848jsF8LUhrJLcIlDE/'
 
 Thank you for your help. We will be in touch as soon as possible.
 
