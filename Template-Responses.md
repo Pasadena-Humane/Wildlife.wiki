@@ -38,6 +38,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 - [Raccoon](#raccoon)
   - [Baby (if uninjured)](#baby-if-uninjured)
 - [Rabbit RHDV](#rabbit-rhdv)
+- [Rats or Mice](#rats-mice)
 - [Skunk](#skunk)
   - [Baby (if uninjured)](#baby-if-uninjured-1)
 - [Snake ID](#snake-id)
@@ -372,6 +373,10 @@ Place the baby in a shaded area near where it was found and place a laundry bask
 # Rabbit RHDV
 
 Due to Rabbit Hemorrhagic Disease Virus (RHDV), we’re unable to rehab wild rabbits at our center. Since our campus also houses domestic rabbits available for adoption in the shelter, the risk of spreading this highly contagious and often fatal virus is too great. Thank you for understanding. You can read more about it here `https://www.cdfa.ca.gov/AHFSS/Animal_Health/RHD.html`
+
+# Rats or Mice
+
+Thank you for calling about the mouse/rat you found. Pasadena Humane's Wildlife Center doesn't rehabilitate mice or rats, and neither do our partner wildlife rehab centers. If you're within our service area, we can accept the animal for humane euthanasia. If you're outside our service area, please surrender the animal to your local animal control or a local veterinarian to assist.
 
 # Skunk
 
