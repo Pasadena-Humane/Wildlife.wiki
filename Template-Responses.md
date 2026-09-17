@@ -286,7 +286,7 @@ Hello, thank you for reaching out. The Pasadena Humane Wildlife Team is now offe
 
 If you are looking for advice on how to handle an exclusion yourself, please refer to `https://awces.com/self-help` where you can find great information on DIY solutions. We do not, unfortunately, have the extra time and resources to spend on the phone giving DIY advice. 
 
-Please let us know if you have additional questions or are interested in scheduling an initial site inspection.
+Please let us know if you have additional questions. To request an initial site inspection, please fill out this form: `https://forms.cloud.microsoft/r/Hf1hfpyEW7`
 
 # Humane Pest Control - Rats
 
