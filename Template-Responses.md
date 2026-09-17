@@ -38,7 +38,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 - [Raccoon](#raccoon)
   - [Baby (if uninjured)](#baby-if-uninjured)
 - [Rabbit RHDV](#rabbit-rhdv)
-- [Rats or Mice](#rats-mice)
+- [Rats or Mice](#rats-or-mice)
 - [Skunk](#skunk)
   - [Baby (if uninjured)](#baby-if-uninjured-1)
 - [Snake ID](#snake-id)
