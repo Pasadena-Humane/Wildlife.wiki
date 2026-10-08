@@ -279,7 +279,7 @@ Hello, thank you for reaching out to the Pasadena Humane Wildlife Helpline. Our 
 
 If you are contacting us about an injured or sick wild animal, please fill out our animal report form so we can determine the best next steps: `https://wrmd.org/embed/public-animal-report-form/GVJ8x8qoqWPeuIWdqqCMSqwTLPE8am848jsF8LUhrJLcIlDE/`
 
-Thank you for your help. We will be in touch as soon as possible.
+PLease text us the confirmation code once completed. Thank you for your help. We will be in touch as soon as possible.
 
 # Humane Exclusion Service
 
