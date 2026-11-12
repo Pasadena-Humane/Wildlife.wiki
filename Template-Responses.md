@@ -1,6 +1,7 @@
 These are template responses to common Requesting Party's (RP) text messages. Customize them as needed.
 
 **Contents**
+- [First Response - Distressed Animal](#first-response---distressed-animal)
 
 - [After Hours](#after-hours)
 - [Animals in Crawl Spaces/Attics/Eviction](#animals-in-crawl-spacesatticseviction)
@@ -23,7 +24,6 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
   - [Ducks in Yards and Pools](#ducks-in-yards-and-pools)
   - [Legal Protections](#legal-protections)
 - [ETA](#ETA)
-- [First Response - Distressed Animal](#first-response---distressed-animal)
 - [Humane Exclusion Service](#humane-exclusion-service)
 - [Humane Pest Control - Rats](#humane-pest-control---rats)
 - [If RP Only Left Voicemail](#if-rp-only-left-voicemail)
@@ -50,7 +50,8 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 
 # After Hours
 
-Hello, thank you for contacting the Pasadena Humane Wildlife Helpline. It seems you have messaged us outside of our hours. We are open from 9:30am to 5:30pm daily. Please help us determine what is best for the animal by texting us a clear photo and giving as much information as possible:
+```
+Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. It seems you have messaged us outside of our hours. We are open from 9:30am to 5:30pm daily. Please help us determine what is best for the animal by texting us a clear photo and giving as much information as possible:
 
 1. What is your first and last name?
 2. What is the address where the animal was found (or closest cross-streets)?
@@ -59,7 +60,8 @@ Hello, thank you for contacting the Pasadena Humane Wildlife Helpline. It seems 
 5. Approximately how big is the animal?
 6. How long have you been observing it?
 
-We will respond to your message when we return. In most cases, it is best to refrain from intervention until a wildlife expert is available. Please see our website for information about baby animals and other wildlife concerns at `https://pasadenahumane.org/services/wildlife/`. For urgent help outside of our normal hours you may contact `(626) 792-7151 x970`.
+We will respond to your message when we return. In most cases, it is best to refrain from intervention until a wildlife expert is available. Please see our website for information about baby animals and other wildlife concerns at `https://pasadenahumane.org/services/wildlife/`. For urgent help outside of our normal hours you may contact (626) 792-7151 x970.
+```
 
 # Animals in Crawl Spaces/Attics/Eviction
 
@@ -71,7 +73,9 @@ Due to the increase of Highly Pathogenic Avian Influenza (HPAI) cases, we are ad
 
 1. **Not Gravely Injured Waterfowls**
 
-   Our policy is to only intervene when absolutely necessary, especially with highly stress-prone species. There is also a highly pathogenic avian influenza throughout California, so we are even MORE careful about which birds we are admitting. It has been detected in mainly waterfowl and some scavenging species (like raptors and corvids). Since the condition of this animal is not severe enough to necessitate humane euthanasia, we recommend the animal be left alone. We would like to give it the opportunity to recover on its own. If its condition deteriorates further, please contact us again. You may also contact IBR (International Bird Rescue) at `(310) 514-2573` to see if they have the capacity to intake it.
+    ```
+    Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. Our policy is to only intervene when absolutely necessary, especially with highly stress-prone species. There is also a highly pathogenic avian influenza throughout California, so we are even MORE careful about which birds we are admitting. It has been detected in mainly waterfowl and some scavenging species (like raptors and corvids). Since the condition of this animal is not severe enough to necessitate humane euthanasia, we recommend the animal be left alone. We would like to give it the opportunity to recover on its own. If its condition deteriorates further, please contact us again. You may also contact IBR (International Bird Rescue) at `(310) 514-2573` to see if they have the capacity to intake it.
+    ```
 
 2. **Healthy Orphaned Waterfowl (not including Mallards)**
 
@@ -80,8 +84,8 @@ Due to the increase of Highly Pathogenic Avian Influenza (HPAI) cases, we are ad
    b. Intake if reunion was unsuccessful
 
 # Bear Info
-
-Thank you for reaching out about bears in your community. This flyer includes information and helpful tips: `https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bear.pdf`
+```
+Thank you for reaching out about bears in your community. This flyer includes information and helpful tips: https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bear.pdf
 
 Bears are native wildlife and are free to roam as determined under the jurisdiction of the Department of Fish and Wildlife; Pasadena Humane is not authorized to trap or relocate them. They are also a valuable part of our ecosystem. We are not authorized to intervene with bears without the direction of Fish and Wildlife.
 
@@ -91,41 +95,42 @@ Additionally, consistently hazing bears whenever they are on our properties or n
 
 In Southern California, black bears do not naturally see humans (even children) as prey - their natural instinct is to fear humans. Children should be taught how to haze. Passive hazing devices like motion-sensing sprinklers and bear fencing help deter bears and other wildlife when you are not home, but the most effective thing is to make sure there are no food, water, or shelter resources that would attract the bear to the property in the first place. 
 
-Small children and pets must be supervised at all times while outside, dogs kept close by and on 6 ft or shorter leashes, and cats be kept indoors or provided an enclosed, predator-proof catio for safety.
+Small children and pets must be supervised at all times while outside, dogs kept close by and on 6 feet or shorter leashes, and cats be kept indoors or provided an enclosed, predator-proof catio for safety.
 
-You can email `wildlife@pasadenahumane.org` with any further questions. Thank you for your consideration and support.
-
+You can email wildlife@pasadenahumane.org with any further questions. Thank you for your consideration and support.
+```
 # Bee Keepers
-
+```
 Thank you for reaching out about bees in your community. Here is a list of local service providers. Please note that they will likely charge a fee for this service.
 
-**Dave Williams**
-- Tel: `6267918979`
-- Cell: `6268081771`
-- Email: `baileystream@gmail.com`
+Dave Williams
+- Tel: 626-791-8979
+- Cell: 626-808-1771
+- Email: baileystream@gmail.com
 
-**Noah's Farm (Hossein Saeedy)**
-- Tel: `6268934355`
-- Email: `zerangsaveh@yahoo.com`
+Noah's Farm (Hossein Saeedy)
+- Tel: 626-893-4355
+- Email: zerangsaveh@yahoo.com
 
-**Anthony & Valeriy Barkanov**
-- Tel: `6267754207`
-- Cell: `7144698721`
-- Email: `vbarkanov@msn.com`
+Anthony & Valeriy Barkanov
+- Tel: 626-775-4207
+- Cell: 714-469-8721
+- Email: vbarkanov@msn.com
 
-**LeRoy Steese**
-- Tel:`8182823208`
-- Tel: `8182823209` 
-- Email:`Beekeepersteese@gmail.com`
+LeRoy Steese
+- Tel: 818-282-3208
+- Tel: 818-282-3209 
+- Email: Beekeepersteese@gmail.com
 
-**Save My Bees (Byron Levy)**
-- Tel: `7078884644`
-- Email: `hello@savemybees.com`
-- Web: `http://www.savemybees.com`
+Save My Bees (Byron Levy)
+- Tel: 707-888-4644
+- Email: hello@savemybees.com
+- Web: https://www.savemybees.com
 
-**Lea and Leon Johnson**
-- Tel: `3109242168`
-- Email: `leajohnson@yahoo.com`
+Lea and Leon Johnson
+- Tel: 310-924-2168
+- Email: leajohnson@yahoo.com
+```
 
 # Bird
 
