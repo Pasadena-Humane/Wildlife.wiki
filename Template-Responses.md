@@ -2,7 +2,6 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 
 **Contents**
 - [First Response - Distressed Animal](#first-response---distressed-animal)
-
 - [After Hours](#after-hours)
 - [Animals in Crawl Spaces/Attics/Eviction](#animals-in-crawl-spacesatticseviction)
 - [Avian Influenza](#avian-influenza)
