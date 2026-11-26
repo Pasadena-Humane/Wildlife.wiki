@@ -1,51 +1,53 @@
 These are template responses to common Requesting Party's (RP) text messages. Customize them as needed.
 
-**Contents**
-- [First Response - Distressed Animal](#first-response---distressed-animal)
-- [After Hours](#after-hours)
-- [Animals in Crawl Spaces/Attics/Eviction](#animals-in-crawl-spacesatticseviction)
-- [Avian Influenza](#avian-influenza)
-- [Bear Info](#bear-info)
-- [Bee Keepers](#bee-keepers)
-- [Bird](#bird)
-  - [Nestling General](#nestling-general)
-  - [Nestling Reunite](#nestling-reunite)
-  - [Fledgling Response](#fledgling-response)
-  - [Window Strike Bird (with no obvious injuries)](#window-strike-bird-with-no-obvious-injuries)
-- [Bobcat Info](#bobcat-info)
-- [Coyote Info](#coyote-info)
-  - [Coyote Still Mobile](#coyote-still-mobile)
-  - [Coyote With Mange](#coyote-with-mange)
-- [Dead or Deceased Pickup](#dead-or-deceased-pickup)
-- [Deer Still Mobile](#deer-still-mobile)
-- [Donate](#donate)
-- [Ducks (Mallards)](#ducks-mallards)
-  - [Ducks in Yards and Pools](#ducks-in-yards-and-pools)
-  - [Legal Protections](#legal-protections)
-- [ETA](#ETA)
-- [Humane Exclusion Service](#humane-exclusion-service)
-- [Humane Pest Control - Rats](#humane-pest-control---rats)
-- [If RP Only Left Voicemail](#if-rp-only-left-voicemail)
-- [Illegal for Public to Rehab](#illegal-for-public-to-rehab)
-- [Illegal to Relocate](#illegal-to-relocate)
-- [Meet in Goodwill Parking](#meet-in-goodwill-parking)
-- [Not in Our Service Area](#not-in-our-service-area)
-- [Opossum](#opossum)
-  - [Dollar bill size and larger (if uninjured)](#dollar-bill-size-and-larger-if-uninjured)
-- [Peafowl Deterrents](#peafowl-deterrents)
-- [Predation Event](#predation-event)
-- [Raccoon](#raccoon)
-  - [Baby (if uninjured)](#baby-if-uninjured)
-- [Rabbit RHDV](#rabbit-rhdv)
-- [Rats or Mice](#rats-or-mice)
-- [Skunk](#skunk)
-  - [Baby (if uninjured)](#baby-if-uninjured-1)
-- [Snake ID](#snake-id)
-- [Squirrel](#squirrel)
-  - [If found in the AM](#if-found-in-the-am)
-  - [If found in the late PM and it looks fine](#if-found-in-the-late-pm-and-it-looks-fine)
-- [Update on Animal](#update-on-animal)
-- [Will You Treat the Animal or Just Kill It?](#will-you-treat-the-animal-or-just-kill-it)
+# Contents
+### General
+* [First Response - Send WRMD Form](#first-response---send-wrmd-form)
+* [After Hours - Send WRMD Form](after-hours---send-wrmd-form)
+* [Donate](#donate)
+* [ETA?](#eta)
+* [Humane Exclusion Service](#humane-exclusion-service)
+* [Humane Pest Control - Rats](#humane-pest-control---rats)
+* [Illegal for Public to Rehab](#illegal-for-public-to-rehab)
+* [Illegal to Relocate](#illegal-to-relocate)
+* [Meet in Goodwill Parking](#meet-in-goodwill-parking)
+* [Not in Our Service Area](#not-in-our-service-area)
+* [Update on Animal](#update-on-animal)
+* [Will You Treat the Animal or Just Kill It?](#will-you-treat-the-animal-or-just-kill-it)
+
+
+### Animals
+* [Avian Influenza](#avian-influenza)
+* [Bears](#bears)
+* [Bees](#bees)
+* [Birds](#birds)
+   * [Nestlings](#nestlings)
+   * [Nestling Re-nesting](#nestling-re-nesting)
+   * [Fledglings](#fledglings)
+   * [Window Strike Bird (with no obvious injuries)](#window-strike-bird-with-no-obvious-injuries)
+* [Bobcats](#bobcats)
+* [Coyotes](#coyotes)
+* [Dead Animals](#dead-animals)
+* [Deer](#deer)
+* [Ducks](#ducks)
+   * [Ducks in Yards and Pools](#ducks-in-yards-and-pools)
+   * [Legal Protections](#legal-protections)
+* [Opossum](#opossum)
+   * [Dollar bill size and larger (if uninjured)](#dollar-bill-size-and-larger-if-uninjured)
+* [Peafowl Deterrents](#peafowl-deterrents)
+* [Predation Event](#predation-event)
+* [Rabbit RHDV](#rabbit-rhdv)
+* [Raccoon](#raccoon)
+* [Rats and Mice](#rats-and-mice)
+* [Skunk](#skunk)
+   * [Uninjured Baby](#uninjured-baby-1)
+* [Snakes](#snakes)
+* [Squirrel](#squirrel)
+   * [If found in the AM](#if-found-in-the-am)
+   * [If found in the PM and it looks healthy](#if-found-in-the-pm-and-it-looks-healthy)
+   * [Shoe box/container examples:](#shoe-boxcontainer-examples)
+   * [Makeshift heating pad example:](#makeshift-heating-pad-example)
+   * [Reunited examples:](#reunited-examples)
 
 # First Response - Send WRMD Form
 ```
@@ -90,7 +92,7 @@ Small children and pets must be supervised at all times while outside, dogs kept
 
 You may email wildlife@pasadenahumane.org with any further questions. Thank you for your consideration and support.
 ```
-# Bee Keepers
+# Bees
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. We do not handle Bees, so we would refer you to service providers that may take care of your Bee situation. Please note that they will likely charge a fee for this service.
 
@@ -139,7 +141,7 @@ Please do not feed the baby and do not check up on it more than once every 2 hou
 ```
 * More details in the [Nestling Reunite Script](Nestling-Reunite-Script).
 * More details in [Making a Nest](Making-a-Nest).
-### Fledgling Response
+### Fledglings
 ```
 It appears that this is a fledgling. At this age they start hopping out of their nest and learning how to fly. These fledglings may stay on the ground for up to 2 weeks before they gain the muscles and learn to fly away. The parents are still around to feed and take care of it, so you should release it under some natural covering nearest to where you found it. It only takes a few seconds for the parents to come back and feed it each time, so it's easy to miss. Please do not feed the bird or check up on it more than once every 2 hours, as this will scare the parents away. Please let us know if you see that the fledgling's condition deteriorates, closing its eyes for long periods, or if it may no longer sit up. Thank you for your efforts.
 ```
