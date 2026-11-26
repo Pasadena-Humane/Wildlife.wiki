@@ -3,7 +3,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 # Contents
 ### General
 * [First Response - Send WRMD Form](#first-response---send-wrmd-form)
-* [After Hours - Send WRMD Form](after-hours---send-wrmd-form)
+* [After Hours - Send WRMD Form](#after-hours---send-wrmd-form)
 * [Donate](#donate)
 * [ETA?](#eta)
 * [Humane Exclusion Service](#humane-exclusion-service)
