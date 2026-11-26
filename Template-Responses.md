@@ -427,9 +427,8 @@ Please contact us after 9:30 AM if the baby is still there. If its condition dec
 
 <img width="600" height="auto" alt="squirrel-reunite-parent" src="https://github.com/user-attachments/assets/9bbaac2c-0f06-449c-8b81-46a965dedc7d" />
 
-[Squirrel reunited video # 1](assets/videos/squirrel-reunite-1.MOV) (click to download)
-
-[Squirrel reunited video # 2](assets/videos/squirrel-reunite-2.MOV) (click to download)
+* [Squirrel reunited video # 1](assets/videos/squirrel-reunite-1.MOV) (click to download)
+* [Squirrel reunited video # 2](assets/videos/squirrel-reunite-2.MOV) (click to download)
 
 # Update on Animal
 ```
