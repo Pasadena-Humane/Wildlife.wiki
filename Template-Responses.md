@@ -415,13 +415,7 @@ The parent should return for the baby and carry it back to the nest. If the baby
 
 Please contact us after 9:30 AM if the baby is still there. If its condition declines after hours, please call dispatch at 626-792-7151 x970. Thank you for your consideration and support.
 ```
-### Shoe box/container examples:
-
-![shoebox image](assets/images/squirrel-reunite-shoebox.jpg)
-
-![basket image](assets/images/squirrel-reunite-basket.jpg)
-
-![jug image](assets/images/squirrel-reunite-jug.jpg)
+<img width="600" height="auto" alt="squirrel nest" src="https://github.com/user-attachments/assets/2aaf30be-6aed-4e01-854e-ac4e844af1b2" />
 
 ### Makeshift heating pad example:
 
