@@ -334,8 +334,7 @@ Great news! This opossum is old enough to be on its own. This is the age that th
 
 Thank you for your consideration and support.
 ```
-![opo dollar 1 image](assets/images/opossum-dollar-1.jpg)
-![opo dollar 2 image](assets/images/opossum-dollar-2.jpg)
+<img width="600" height="auto" alt="opossum-dollar" src="https://github.com/user-attachments/assets/fd2a750d-da1b-4187-a407-342f2b67b8a8" />
 # Peafowl Deterrents
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. This flyer includes information and helpful tips: 
