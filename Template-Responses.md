@@ -356,7 +356,7 @@ Great news! This opossum is old enough to be on its own. This is the age that th
 
 Thank you for your consideration and support.
 ```
-<img width="600" height="auto" alt="opossum-dollar" src="https://github.com/user-attachments/assets/fd2a750d-da1b-4187-a407-342f2b67b8a8" />
+![Opossum Dollar Bill Size Comparison](assets/images/opossum-dollar.png)
 
 # Peafowl Deterrents
 ```
@@ -439,15 +439,15 @@ Please contact us after 9:30 AM if the baby is still there. If its condition dec
 ```
 ### Shoe box/container examples:
 
-<img width="600" height="auto" alt="squirrel nest" src="https://github.com/user-attachments/assets/2aaf30be-6aed-4e01-854e-ac4e844af1b2" />
+![Squirrel Container Examples](assets/images/squirrel nest.jpg)
 
 ### Makeshift heating pad example:
 
-<img width="494" height="auto" alt="squirrel-reunite-sock" src="https://github.com/user-attachments/assets/cec2a6dc-78d8-4697-8e0f-6f14897f4ee6" />
+![Squirrel Heated Sock Example](assets/images/squirrel-reunite-sock.png)
 
 ### Reunited examples:
 
-<img width="600" height="auto" alt="squirrel-reunite-parent" src="https://github.com/user-attachments/assets/9bbaac2c-0f06-449c-8b81-46a965dedc7d" />
+![Squirrel Reunited](assets/images/squirrel-reunite-parent.jpg)
 
 * [Squirrel reunited video # 1](assets/videos/squirrel-reunite-1.MOV) (click to download)
 * [Squirrel reunited video # 2](assets/videos/squirrel-reunite-2.MOV) (click to download)
