@@ -128,7 +128,7 @@ Please head to the Goodwill parking lot just behind Pasadena Humane: 340 S Fair 
 
 We have two reserved parking spots in the southeast section of the Goodwill parking lot for our Wildlife Department. When you have arrived, please stay inside your car and let us know with a text. We will be out to meet you as soon as we are available. Thank you for your willingness to help our wild neighbors!
 ```
-![Parking Location](/assets/goodwillparking.png)
+![goodwill aerial image](assets/images/goodwill-aerial-circle.jpg)
 
 # Not in Our Service Area
 ```
