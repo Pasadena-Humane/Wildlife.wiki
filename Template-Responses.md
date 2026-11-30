@@ -439,7 +439,7 @@ Please contact us after 9:30 AM if the baby is still there. If its condition dec
 ```
 ### Shoe box/container examples:
 
-![Squirrel Container Examples](assets/images/squirrel nest.jpg)
+![Squirrel Container Examples](assets/images/squirrel-nest.jpg)
 
 ### Makeshift heating pad example:
 
