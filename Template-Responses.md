@@ -33,7 +33,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 * [Ducks](#ducks)
    * [Ducks in Yards and Pools](#ducks-in-yards-and-pools)
    * [Legal Protections](#legal-protections)
-* [Herons and Egrets] (#herons-and-egrets)
+* [Herons and Egrets](#herons-and-egrets)
 * [Opossum](#opossum)
    * [Dollar bill size and larger (if uninjured)](#dollar-bill-size-and-larger-if-uninjured)
 * [Peafowl Deterrents](#peafowl-deterrents)
