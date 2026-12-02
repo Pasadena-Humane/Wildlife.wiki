@@ -27,6 +27,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
    * [Window Strike Bird (with no obvious injuries)](#window-strike-bird-with-no-obvious-injuries)
 * [Bobcats](#bobcats)
 * [Coyotes](#coyotes)
+   * [Coyotes With Mange](#coyotes-with-mange)
 * [Dead Animals](#dead-animals)
 * [Deer](#deer)
 * [Ducks](#ducks)
@@ -279,6 +280,10 @@ If you observe that the Coyote's condition deteriorates such that it is unable t
 
 You may participate in community science by reporting all coyote sightings and encounters at https://ucanr.edu/sites/CoyoteCacher/
 You may also email wildlife@pasadenahumane.org with any further questions. Thank you for your consideration and support.
+```
+### Coyotes With Mange
+```
+Hi, thanks for contacting Pasadena Humane Wildlife Helpline. Mange is endemic in our local [coyote/bobcat] population, and animals can sometimes recover without treatment. Per CA Dept of Fish and Wildlife, we can't trap or capture animals that are still mobile, and capture is very stressful for the animal. If it can no longer walk or stand, please call our dispatch at (626) 792-7151 x970. Until then, please keep your distance, don't feed it or leave out food or water, and haze it if it approaches people. If you'd like to report your concerns to CDFW directly, you can reach their regional office at (858) 467-4201, though they're unlikely to step in.
 ```
 # Dead Animals
 ```
