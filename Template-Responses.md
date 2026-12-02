@@ -49,6 +49,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
    * [Shoe box/container examples:](#shoe-boxcontainer-examples)
    * [Makeshift heating pad example:](#makeshift-heating-pad-example)
    * [Reunited examples:](#reunited-examples)
+* [Still Mobile](#still-mobile)
 
 
 ***
@@ -456,3 +457,8 @@ Please contact us after 9:30 AM if the baby is still there. If its condition dec
 
 * [Squirrel reunited video # 1](assets/videos/squirrel-reunite-1.MOV) (click to download)
 * [Squirrel reunited video # 2](assets/videos/squirrel-reunite-2.MOV) (click to download)
+
+# Still Mobile
+```
+Hi, thanks for contacting Pasadena Humane Wildlife Helpline. Per CA Dept of Fish and Wildlife, we're not permitted to trap or capture wildlife that is still reasonably mobile, even if the animal appears injured. Capture is very stressful and poses a risk to the animal and our staff, and many animals recover without intervention. If the animal can no longer walk, stand, or move away from people, please call our dispatch at (626) 792-7151 x970. In the meantime, please give it space and don't feed it. Let us know if you have any further questions.
+```
