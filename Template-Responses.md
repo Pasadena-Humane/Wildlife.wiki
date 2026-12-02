@@ -33,6 +33,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 * [Ducks](#ducks)
    * [Ducks in Yards and Pools](#ducks-in-yards-and-pools)
    * [Legal Protections](#legal-protections)
+* [Herons and Egrets] (#herons-and-egrets)
 * [Opossum](#opossum)
    * [Dollar bill size and larger (if uninjured)](#dollar-bill-size-and-larger-if-uninjured)
 * [Peafowl Deterrents](#peafowl-deterrents)
@@ -353,6 +354,10 @@ It is illegal to:
 If You See Injured or Distressed Ducks:
 - If a duck appears injured (limping, unable to fly, bleeding, or stuck), or if ducklings are orphaned or abandoned, please let us know.
 - Do not attempt to capture or care for injured ducks yourself unless instructed to do so - it’s easy to accidentally cause more harm.
+```
+# Herons and Egrets
+```
+Hi, thanks for contacting Pasadena Humane Wildlife Helpline. We understand your concern, but it's normal for herons and egrets to visit residential neighborhoods. They're usually seen near water, but they also hunt on land for lizards, insects like dragonflies, and even small mammals. When hunting, they often stand still in one spot for long stretches so they don't scare off their prey, which can look concerning. We suggest watching the bird from a distance. If it hasn't moved on after a couple of hours, or it's condition declines, please reach back out to us.
 ```
 # Opossum 
 
