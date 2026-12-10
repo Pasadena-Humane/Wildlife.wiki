@@ -125,11 +125,11 @@ Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. It is il
 ```
 # Meet in Goodwill Parking
 ```
-Since you will be in close quarters with a wild animal, please minimize further stress for it by not playing loud music, keeping voices to a whisper, keeping the animal in a covered container, and refrain from peeking in at it. If possible, please place the animal in a secure location such as the passenger side floor in the vehicle to prevent constant/sudden movements during the car ride. Do not smoke or bring along pets while transporting the animal. 
+Excellent! Since you will be in close quarters with a wild animal, please minimize further stress for it by not playing loud music, keeping voices to a whisper, keeping the animal in a covered container, and refrain from peeking in at it. If possible, please place the animal in a secure location such as the passenger side floor in the vehicle to prevent constant/sudden movements during the car ride. Do not smoke or bring along pets while transporting the animal. 
 
 Please head to the Goodwill parking lot just behind Pasadena Humane: 340 S Fair Oaks, Pasadena, CA 91105
 
-We have two reserved parking spots in the southeast section of the Goodwill parking lot for our Wildlife Department. When you have arrived, please stay inside your car and let us know with a text. We will be out to meet you as soon as we are available. Thank you for your willingness to help our wild neighbors!
+Please see the attached picture showing that we have two reserved parking spots in the southeast section of the Goodwill parking lot for our Wildlife Department. When you have arrived, please stay inside your car and let us know with a text. We will be out to meet you as soon as we are available. Thank you for your willingness to help our wild neighbors!
 ```
 ![Parking Location Map](assets/images/goodwillparking.png)
 
