@@ -285,7 +285,9 @@ You may also email wildlife@pasadenahumane.org with any further questions. Thank
 ```
 ### Coyotes With Mange
 ```
-Hi, thanks for contacting Pasadena Humane Wildlife Helpline. Mange is endemic in our local [coyote/bobcat] population, and animals can sometimes recover without treatment. Per CA Dept of Fish and Wildlife, we can't trap or capture animals that are still mobile, and capture is very stressful for the animal. If it can no longer walk or stand, please call our dispatch at (626) 792-7151 x970. Until then, please keep your distance, don't feed it or leave out food or water, and haze it if it approaches people. If you'd like to report your concerns to CDFW directly, you can reach their regional office at (858) 467-4201, though they're unlikely to step in.
+Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. Mange is endemic in our local Coyote population, and these animals can sometimes recover without treatment. Per CA Dept of Fish and Wildlife, we are not permitted to trap or capture animals that are still mobile, and doing so causes a lot of stress for the animal. If it can no longer walk or stand, please call our dispatch at (626) 792-7151 x970. Until then, please keep your distance, do not feed it or leave out food or water, and haze it if it approaches people.
+
+If you would like to report your concerns to CA Dept Fish and Wildlife directly, you can reach their regional office at (858) 467-4201, though they're unlikely to step in.
 ```
 # Dead Animals
 ```
@@ -357,7 +359,11 @@ If You See Injured or Distressed Ducks:
 ```
 # Herons and Egrets
 ```
-Hi, thanks for contacting Pasadena Humane Wildlife Helpline. We understand your concern, but it's normal for herons and egrets to visit residential neighborhoods. They're usually seen near water, but they also hunt on land for lizards, insects like dragonflies, and even small mammals. When hunting, they often stand still in one spot for long stretches so they don't scare off their prey, which can look concerning. We suggest watching the bird from a distance. If it hasn't moved on after a couple of hours, or it's condition declines, please reach back out to us.
+Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. We understand your concern, but it is normal for herons and egrets to visit residential neighborhoods. They are usually seen near water, but they also hunt on land for lizards, insects like dragonflies, and even small mammals. 
+
+When hunting, they often stand still in one spot for a long time so that they do not scare off their prey, which can look concerning. We suggest watching the bird from a distance. If it has not moved on after a couple of hours, or its condition declines, please reach out again so we can take further action.
+
+Thank you for your efforts!
 ```
 # Opossum 
 
@@ -465,5 +471,7 @@ Please contact us after 9:30 AM if the baby is still there. If its condition dec
 
 # Still Mobile
 ```
-Hi, thanks for contacting Pasadena Humane Wildlife Helpline. Per CA Dept of Fish and Wildlife, we're not permitted to trap or capture wildlife that is still reasonably mobile, even if the animal appears injured. Capture is very stressful and poses a risk to the animal and our staff, and many animals recover without intervention. If the animal can no longer walk, stand, or move away from people, please call our dispatch at (626) 792-7151 x970. In the meantime, please give it space and don't feed it. Let us know if you have any further questions.
+Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. CA Dept of Fish and Wildlife does not permit us to trap or capture wildlife that is still reasonably mobile, even if the animal appears injured. Capture is very stressful and poses a risk to the animal and our staff, and many animals recover without intervention. If the animal can no longer walk, stand, or move away from people, please reach out to us again here or call our dispatch at (626) 792-7151 x970. In the meantime, please give it space and do not feed it.
+
+Please let us know if you have any further questions. Thank you for your concerns.
 ```
