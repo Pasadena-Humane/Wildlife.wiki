@@ -42,6 +42,7 @@ These are template responses to common Requesting Party's (RP) text messages. Cu
 * [Raccoon](#raccoon)
 * [Rats and Mice](#rats-and-mice)
 * [Skunk](#skunk)
+   * [Skunk Sprayed](#skunk-sprayed)
    * [Uninjured Baby](#uninjured-baby-1)
 * [Snakes](#snakes)
 * [Squirrel](#squirrel)
@@ -423,6 +424,20 @@ https://pasadenahumane.org/services/animal-care-and-control/animal-control
 Thank you for your consideration and support.
 ```
 # Skunk
+
+### Skunk Sprayed
+```
+Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. Here are some tips to deal with Skunk odors and sprays.
+
+Mix the following ingredients into a large bowl:
+- 1 quart of Hydrogen Peroxide
+- 1/4 cup of baking soda
+- 1 teaspoon of liquid dish soap
+
+Apply the mixture onto a wash cloth and use it to clean a person/pet/surface that the Skunk sprayed on. Bathe or shower afterwards.
+
+If the skunk leaves a foul odor, use odor eliminators available at various hardware stores that can last a few days. If the odor persists for weeks, then the Skunk may be dead in which case please reach out to us again for further action. Good luck!
+```
 
 ### Uninjured Baby
 ```
