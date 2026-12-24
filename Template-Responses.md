@@ -511,15 +511,15 @@ Please contact us after 9:30 AM if the baby is still there. If its condition dec
 [_Return to Contents_ ⤴](#contents)
 ### Shoe box/container examples:
 
-![Squirrel Container Examples](assets/images/squirrel-nest.jpg)
+![Squirrel-Container-Examples](assets/images/squirrel-nest.jpg)
 
 ### Makeshift heating pad example:
 
-![Squirrel Heated Sock Example](assets/images/squirrel-reunite-sock.png)
+![Squirrel-Heated-Sock-Example](assets/images/squirrel-reunite-sock.png)
 
 ### Reunited examples:
 
-![Squirrel Reunited](assets/images/squirrel-reunite-parent.jpg)
+![Squirrel-Reunited](assets/images/squirrel-reunite-parent.jpg)
 
 * [Squirrel reunited video # 1](assets/videos/squirrel-reunite-1.MOV) (click to download)
 * [Squirrel reunited video # 2](assets/videos/squirrel-reunite-2.MOV) (click to download)
