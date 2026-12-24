@@ -34,7 +34,7 @@ Opossums are shy, non-aggressive creatures who have the misfortune of scaring pe
 
 **ADVICE:** Baby opossums stay in their mother's pouch until they are about 2.5 months old and the size of a mouse. At this age, they ride on Mom's back and can sometimes fall off without her noticing. 
 
-**REFERRAL:** If the baby opossum is shorter than 7 inches long (smaller than a dollar bill, not including the tail), she is too young to be on her own. Refer the caller to a wildlife rehabilitator. If the baby's body length is longer than 7 inches (bigger than a dollar bill, not including the tail), then she's big enough to survive on her own.
+**REFERRAL:** If the baby opossum is shorter than 6 inches long (smaller than a dollar bill, not including the tail), she is too young to be on her own. Refer the caller to a wildlife rehabilitator. If the baby's body length is longer than 6 inches (bigger than a dollar bill, not including the tail), then she's big enough to survive on her own.
 
 # Opossum in Trash Can
 
