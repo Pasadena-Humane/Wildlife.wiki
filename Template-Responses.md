@@ -396,8 +396,8 @@ Thank you for your efforts!
 ```
 [_Return to Contents_ ⤴](#contents)
 # Opossum 
-
 ### Dollar bill size and larger (if uninjured)
+- Longer than 6 inches from tip of nose to base of tail.
 ```
 Great news! This opossum is old enough to be on its own. This is the age that they will start to fall off of mom's back and venture off on their own. You may place the opossum back outside under a bush or other coverage so they may continue exploring their surroundings and grow.
 
