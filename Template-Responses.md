@@ -69,6 +69,7 @@ https://wrmd.org/embed/public-animal-report-form/GVJ8x8qoqWPeuIWdqqCMSqwTLPE8am8
 
 Thank you for your help. We will be in touch as soon as possible.
 ```
+[_Return to Contents_ ⤴](#contents)
 # After Hours - Send WRMD Form
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. You have messaged us outside of our operating hours, which are from 9:30 AM to 5:30 PM daily. Please help us determine what is best for the animal by submitting a completed animal report form at the following link, and then sending us the confirmation code when it is done. For urgent wildlife issues after hours, you may contact our dispatch at (626) 792-7151 x970.
@@ -77,18 +78,21 @@ https://wrmd.org/embed/public-animal-report-form/GVJ8x8qoqWPeuIWdqqCMSqwTLPE8am8
 
 Thank you for your help. We will be in touch as soon as possible.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Donate
 ```
 Thank you for assisting wildlife in distress. Your ongoing support is vital to the wildlife in our community. As a non-profit organization, we rely on donations to care for the thousands of wild animals who need our care each year. Please consider giving today to help ensure we may continue this critical program:
 
 https://pasadenahumane.org/supportwildlife
 ```
+[_Return to Contents_ ⤴](#contents)
 # ETA?
 ```
 Unfortunately, we are unable to give an ETA since it depends on various factors, but an animal control officer has been dispatched. It typically takes roughly 30 minutes to 3 hours for them to arrive.
 
 If you need to leave, you may safely place the animal in a box on your porch (or another accessible spot) for pickup. If you cannot confine it, please let us know what time you will be back so an officer may meet you then.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Humane Exclusion Service
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. We offer a humane wildlife exclusion service where we help with wildlife conflict issues as an alternative to conventional pest control companies which often trap and euthanize wildlife.
@@ -102,6 +106,7 @@ https://awces.com/self-help
 You may email wildlife@pasadenahumane.org with any further questions. To request an initial site inspection, please fill out this form:
 https://forms.cloud.microsoft/r/Hf1hfpyEW7
 ```
+[_Return to Contents_ ⤴](#contents)
 # Humane Pest Control - Rats
 ```
 For the cost of an initial site inspection of $145, The Pasadena Humane Wildlife Team may provide customized consultation to help you prevent rats/rodents from entering your property. To request an initial site inspection, please fill out this form:
@@ -113,6 +118,7 @@ https://humanepestpro.com
 
 You may email wildlife@pasadenahumane.org with any further questions. Thank you for addressing your conflicts with compassion!
 ```
+[_Return to Contents_ ⤴](#contents)
 # Illegal for Public to Rehab
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. California Code of Regulations, Title 14, Section 679 gives the public 48 hours to contact the California Department of Fish and Wildlife or a licensed rehabilitator to place an injured or orphaned wild animal. Keeping wild animals beyond that window is not legal, nor is it in the best interest of the animal. Licensed wildlife rehabilitators hold specific permits from Fish and Wildlife that allow them to care for wildlife in captivity. Those permits exist because captivity is extremely stressful for wild animals, and they need species-specific care. Even with the best intentions, well-meaning rescuers may unintentionally cause a wild animal to die from something called capture myopathy, a stress response to human handling.
@@ -120,10 +126,12 @@ Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. Californ
 Please contact a licensed wildlife rehabilitator using the following website as soon as possible, as they will not allow an animal to continue suffering. Thank you for your consideration and support.
 https://wildlife.ca.gov/Conservation/Laboratories/Wildlife-Health/Rehab/Facilities
 ```
+[_Return to Contents_ ⤴](#contents)
 # Illegal to Relocate
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. It is illegal to relocate wildlife in the state of California per Section 465.5 of 14 of the California Code of Regulations. The most appropriate thing to do is to release the animal on the same property where it was trapped. Please let us know if you need more advice about this. Thank you for your consideration and support.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Meet in Goodwill Parking
 ```
 Excellent! Since you will be in close quarters with a wild animal, please minimize further stress for it by not playing loud music, keeping voices to a whisper, keeping the animal in a covered container, and refrain from peeking in at it. If possible, please place the animal in a secure location such as the passenger side floor in the vehicle to prevent constant/sudden movements during the car ride. Do not smoke or bring along pets while transporting the animal. 
@@ -134,6 +142,7 @@ Please see the attached picture showing that we have two reserved parking spots 
 ```
 ![Parking Location Map](assets/images/goodwillparking.png)
 
+[_Return to Contents_ ⤴](#contents)
 # Not in Our Service Area
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. Unfortunately, you are outside of our service area. We may only accept animals from inside our service cities at this time. You may read more about it here:
@@ -147,6 +156,7 @@ https://acwm.lacounty.gov/animal-control-shelter-services/
 
 You may also try contacting your local exotic veterinary clinic. Thank you for your consideration and support.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Update on Animal
 ```
 Thank you for your care and compassion for our wildlife neighbors. For updates, please email wildlife@pasadenahumane.org and include your name, phone number, address the animal was found, and following animal ID number.
@@ -155,12 +165,14 @@ Your ID # is
 
 Please allow at least 7 days for a response as our staff primarily attends to the direct care of incoming patients. Thank you.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Will You Treat the Animal or Just Kill It?
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. Our team consists of trained and certified wildlife veterinarians who will give all admitted wildlife animals a full medical exam and treatment in our facility inspected and licensed by state and federal agencies. Wildlife in need of long-term care will be sent to state-certified wildlife rehabilitators. Humane and compassionate euthanasia is only given when medically appropriate and to cease animal distress.
 
 You may email wildlife@pasadenahumane.org with any further questions. Thank you for your consideration and support.
 ```
+[_Return to Contents_ ⤴](#contents)
 ***
 ***
 # Avian Influenza
@@ -172,6 +184,8 @@ You may email wildlife@pasadenahumane.org with any further questions. Thank you 
 2. **Healthy Orphaned Waterfowl (not including Mallards)**
     1. Try to REUNITE
     2. Intake if reunion was unsuccessful
+
+[_Return to Contents_ ⤴](#contents)
 # Bears
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. This flyer includes information about bears: https://pasadenahumane.org/wp-content/uploads/2023/04/23_4_Wildlife-Flyers_Web_Bear.pdf
@@ -190,6 +204,7 @@ We can also refer you to Wild Neighbor at (805) 997-5522 or info@wildneighbor.co
 
 You may email wildlife@pasadenahumane.org with any further questions. Thank you for your consideration and support.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Bees
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. We do not handle Bees, so we will refer you to local service providers that will humanely resolve your Bee situation. Please note that they will likely charge a fee for this service.
@@ -222,6 +237,7 @@ Lea and Leon Johnson
 - Tel: 310-924-2168
 - Email: leajohnson@yahoo.com
 ```
+[_Return to Contents_ ⤴](#contents)
 # Birds
 ### Nestlings
 ```
@@ -229,6 +245,7 @@ It appears that this is a healthy nestling. The best thing you may do for this b
 
 https://pasadenahumane.org/wp-content/uploads/2021/02/Baby-Bird-Flow-Chart_2021.pdf
 ```
+[_Return to Contents_ ⤴](#contents)
 ### Nestling Re-nesting
 ```
 It appears that this a nestling and its legs might not be strong enough to stand or walk on its own. The best thing you may do for this bird is to re-nest it and see if its parents are still around. 
@@ -237,12 +254,14 @@ Please get a small container such as a box and line it with tissue paper and som
 
 Please do not feed the baby and do not check up on it more than once every 2 hours or so as this will scare the parents away. Please let us know if the baby’s condition or attitude changes or if you have any other questions.
 ```
+[_Return to Contents_ ⤴](#contents)
 * More details in the [Nestling Reunite Script](Nestling-Reunite-Script).
 * More details in [Making a Nest](Making-a-Nest).
 ### Fledglings
 ```
 It appears that this is a fledgling. At this age they start hopping out of their nest and learning how to fly. These fledglings may stay on the ground for up to 2 weeks before they gain the muscles and learn to fly away. The parents are still around to feed and take care of it, so you should release it under some natural covering nearest to where you found it. It only takes a few seconds for the parents to come back and feed it each time, so it's easy to miss. Please do not feed the bird or check up on it more than once every 2 hours, as this will scare the parents away. Please let us know if you see that the fledgling's condition deteriorates, closing its eyes for long periods, or if it may no longer sit up. Thank you for your efforts.
 ```
+[_Return to Contents_ ⤴](#contents)
 ### Window Strike Bird (with no obvious injuries)
 - We may admit these for supportive care.
 
@@ -264,6 +283,7 @@ We recommend children and pets be supervised at all times while outside, dogs be
 
 You may email wildlife@pasadenahumane.org with any further questions. Thank you for your consideration and support.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Coyotes
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. This flyer includes information and helpful tips:
@@ -286,18 +306,21 @@ If you observe that the Coyote's condition deteriorates such that it is unable t
 You may participate in community science by reporting all coyote sightings and encounters at https://ucanr.edu/sites/CoyoteCacher/
 You may also email wildlife@pasadenahumane.org with any further questions. Thank you for your consideration and support.
 ```
+[_Return to Contents_ ⤴](#contents)
 ### Coyotes With Mange
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. Mange is endemic in our local Coyote population, and these animals can sometimes recover without treatment. Per CA Dept of Fish and Wildlife, we are not permitted to trap or capture animals that are still mobile, and doing so causes a lot of stress for the animal. If it can no longer walk or stand, please call our dispatch at (626) 792-7151 x970. Until then, please keep your distance, do not feed it or leave out food or water, and haze it if it approaches people.
 
 If you would like to report your concerns to CA Dept Fish and Wildlife directly, you can reach their regional office at (858) 467-4201, though they're unlikely to step in.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Dead Animals
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. You may dispose of the body yourself by using your trash disposal service in a garbage bag, by burying it, or by placing it in compost.
 
 If you would like to have us pick it up, please call 626-792-7151 x265 to be connected to our DOA Pickup Request line, where you may leave a voicemail with details of the animal and its location. Thank you for your efforts.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Deer
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. Here is a flyer with more information about Deer:
@@ -307,6 +330,7 @@ Deer are native wildlife and are under the jurisdiction of the California Depart
 
 You may email wildlife@pasadenahumane.org with any further questions. Thank you for your consideration and support.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Ducks
 
 ### Ducks in Yards and Pools
@@ -347,6 +371,7 @@ Nests with Eggs or Ducklings Are Protected:
 - Ducklings usually hatch after about 25 days. Within 24 hours of hatching, the mother will lead them to water.
 - During this time, keep pets and children away from the duck family.
 ```
+[_Return to Contents_ ⤴](#contents)
 ### Legal Protections
 ```
 Ducks/Mallards are protected under the Migratory Bird Treaty Act of 1918.
@@ -360,6 +385,7 @@ If You See Injured or Distressed Ducks:
 - If a duck appears injured (limping, unable to fly, bleeding, or stuck), or if ducklings are orphaned or abandoned, please let us know.
 - Do not attempt to capture or care for injured ducks yourself unless instructed to do so - it’s easy to accidentally cause more harm.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Herons and Egrets
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. We understand your concern, but it is normal for herons and egrets to visit residential neighborhoods. They are usually seen near water, but they also hunt on land for lizards, insects like dragonflies, and even small mammals. 
@@ -368,6 +394,7 @@ When hunting, they often stand still in one spot for a long time so that they do
 
 Thank you for your efforts!
 ```
+[_Return to Contents_ ⤴](#contents)
 # Opossum 
 
 ### Dollar bill size and larger (if uninjured)
@@ -378,6 +405,7 @@ Thank you for your consideration and support.
 ```
 ![Opossum Dollar Bill Size Comparison](assets/images/opossum-dollar.png)
 
+[_Return to Contents_ ⤴](#contents)
 # Peafowl Deterrents
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. This flyer includes information and helpful tips: 
@@ -398,12 +426,14 @@ Peafowls prefer to roost in safe areas, such as overhanging trees: Hire a certif
 
 You may email wildlife@pasadenahumane.org with any further questions. Thank you for your consideration and support.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Predation Event
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. We understand it may be upsetting to witness a predation event, but these interactions are a natural part of a healthy ecosystem. For this reason, we do not intervene in native wildlife predation and allow these situations to unfold without human interference. If the predator has left the area with no sign of return after 30 minutes, please reach out again and we may reassess the situation.
 
 Thank you for your consideration and support.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Raccoon
 ### Uninjured Baby
 ```
@@ -411,6 +441,7 @@ Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. Place th
 
 Thank you for your consideration and support.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Rabbit RHDV
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. Due to Rabbit Hemorrhagic Disease Virus (RHDV), we are unable to rehab wild rabbits at our center. Since our campus also houses domestic rabbits available for adoption in the shelter, the risk of spreading this highly contagious and often fatal virus is too great. You may read more about it here: 
@@ -418,6 +449,7 @@ https://www.cdfa.ca.gov/AHFSS/Animal_Health/RHD.html
 
 Thank you for your consideration and support.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Rats and Mice
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. We do not rehabilitate mice or rats, and neither do our partner wildlife rehab centers. If you are within our service area, we may accept the animal for humane euthanasia. If you are outside our service area, please surrender the animal to your local animal control or a local veterinarian. You may see if you are in our service area here:
@@ -425,6 +457,7 @@ https://pasadenahumane.org/services/animal-care-and-control/animal-control
 
 Thank you for your consideration and support.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Skunk
 
 ### Skunk Sprayed
@@ -440,6 +473,7 @@ Apply the mixture onto a wash cloth and use it to clean a person/pet/surface tha
 
 If the skunk leaves a foul odor, use odor eliminators available at various hardware stores that can last a few days. If the odor persists for weeks, then the Skunk may be dead in which case please reach out to us again for further action. Good luck!
 ```
+[_Return to Contents_ ⤴](#contents)
 
 ### Uninjured Baby
 ```
@@ -447,6 +481,7 @@ Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. Please p
 
 Please reach out to us again if the baby's attitude changes or if it is still there by the following morning. Thank you for your consideration and support.
 ```
+[_Return to Contents_ ⤴](#contents)
 # Snakes
 
 For helpline personnel: Review the following links to help identify the species of snake for the RP. Gopher snakes are often mistaken for rattlesnakes although they are almost harmless and very beneficial pest control. Dangerous venomous snakes have a large, wide head with cat-eye pupils in their eyes, and large scales on their body.
@@ -455,6 +490,7 @@ For helpline personnel: Review the following links to help identify the species 
 - https://californiaherps.com/snakes/snakespics.html
 - https://www.losangelessnakes.com
 
+[_Return to Contents_ ⤴](#contents)
 # Squirrel
 
 ### If found in the AM
@@ -463,6 +499,7 @@ Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. Please p
 
 Thank you for your consideration and support.
 ```
+[_Return to Contents_ ⤴](#contents)
 ### If found in the PM and it looks healthy
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. We would like to give the parents the chance to come back for their baby. Since there are a few hours of daylight left, please place the baby in a shoebox or similar container and place the box back as close to where the baby was found as reasonable. You may place a makeshift heating pad (warm rice-filled sock) in the box if you would like to, ensure it it not too hot by holding to your skin for 5-10 seconds. Using a wireless or phone speaker, play baby fox squirrel calls which may be found on YouTube. Place the speaker near the baby for a few hours and do not disturb it. Please do not attempt to feed or water the squirrel.
@@ -471,6 +508,7 @@ The parent should return for the baby and carry it back to the nest. If the baby
 
 Please contact us after 9:30 AM if the baby is still there. If its condition declines after hours, please call dispatch at 626-792-7151 x970. Thank you for your consideration and support.
 ```
+[_Return to Contents_ ⤴](#contents)
 ### Shoe box/container examples:
 
 ![Squirrel Container Examples](assets/images/squirrel-nest.jpg)
@@ -486,9 +524,11 @@ Please contact us after 9:30 AM if the baby is still there. If its condition dec
 * [Squirrel reunited video # 1](assets/videos/squirrel-reunite-1.MOV) (click to download)
 * [Squirrel reunited video # 2](assets/videos/squirrel-reunite-2.MOV) (click to download)
 
+[_Return to Contents_ ⤴](#contents)
 # Still Mobile
 ```
 Hello, thank you for reaching out to Pasadena Humane Wildlife Helpline. CA Dept of Fish and Wildlife does not permit us to trap or capture wildlife that is still reasonably mobile, even if the animal appears injured. Capture is very stressful and poses a risk to the animal and our staff, and many animals recover without intervention. If the animal can no longer walk, stand, or move away from people, please reach out to us again here or call our dispatch at (626) 792-7151 x970. In the meantime, please give it space and do not feed it.
 
 Please let us know if you have any further questions. Thank you for your concerns.
 ```
+[_Return to Contents_ ⤴](#contents)
