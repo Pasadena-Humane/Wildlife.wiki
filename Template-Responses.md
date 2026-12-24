@@ -186,6 +186,8 @@ In Southern California, black bears do not naturally see humans (even children) 
 
 Small children and pets must be supervised at all times while outside, dogs kept close by and on 6 feet or shorter leashes, and cats be kept indoors or provided an enclosed, predator-proof catio for safety.
 
+We can also refer you to Wild Neighbor at (805) 997-5522 or info@wildneighbor.com for Bear conflict prevention.
+
 You may email wildlife@pasadenahumane.org with any further questions. Thank you for your consideration and support.
 ```
 # Bees
